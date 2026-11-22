@@ -2,6 +2,7 @@ services:
   - type: web
     name: banglaclaw-api
     runtime: docker
+    plan: free
     dockerfilePath: ./backend/Dockerfile
     dockerContext: .
     healthCheckPath: /v1/openapi.json
