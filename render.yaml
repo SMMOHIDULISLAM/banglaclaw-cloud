@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: banglaclaw-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /v1/openapi.json
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: BANGLACLAW_BASE_URL
+        sync: false
+      - key: BANGLACLAW_MODEL
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: BANGLACLAW_SECRET_KEY
+        generateValue: true
