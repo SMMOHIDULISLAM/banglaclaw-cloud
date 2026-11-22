@@ -1,0 +1,18 @@
+model:
+  provider: openai-compatible
+
+storage:
+  type: memory
+
+skills:
+  dirs:
+    - /app/skills
+
+tools:
+  allow:
+    - calculator
+    - current_datetime
+    - search_knowledge
+    - remember
+    - recall
+    - forget
