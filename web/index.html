@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="BanglaClaw cloud chat">
+  <title>BanglaClaw</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="mark">🐾</div>
+      <div>
+        <h1>BanglaClaw</h1>
+        <p>বাংলা, Banglish বা English-এ লিখুন</p>
+      </div>
+      <span id="status" class="status">Ready</span>
+    </header>
+
+    <section id="messages" class="messages" aria-live="polite">
+      <article class="message assistant">স্বাগতম! কীভাবে সাহায্য করতে পারি?</article>
+    </section>
+
+    <form id="chat-form">
+      <label class="sr-only" for="prompt">Message</label>
+      <textarea id="prompt" rows="2" placeholder="আপনার প্রশ্ন লিখুন…" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
