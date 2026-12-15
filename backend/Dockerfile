@@ -6,6 +6,7 @@ RUN npm install --global @entrogic-net/cli@1.7.0 \
 WORKDIR /app
 COPY backend/banglaclaw.yaml ./banglaclaw.yaml
 COPY skills ./skills
+COPY third-party ./third-party
 
 ENV NODE_ENV=production
 ENV PORT=3000
