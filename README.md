@@ -52,6 +52,22 @@ The backend key remains inside the Netlify Function and is never returned to the
 
 Store each reviewed skill at `skills/<skill-name>/SKILL.md`. Skills provide instructions; actual capabilities also require corresponding backend tools or MCP servers.
 
+### Upstream skills
+
+BanglaClaw can import the skill definitions published by [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates). Each imported skill is stored as a separate `skills/upstream-*/SKILL.md`; its category and source are recorded in `third-party/claude-code-templates-skills.json`.
+
+To import the next reviewed batch from a local upstream checkout, run:
+
+```sh
+python3 scripts/import_upstream_skills.py --source-dir /path/to/claude-code-templates --limit 100
+```
+
+The importer validates BanglaClaw's skill metadata, preserves source attribution, avoids name collisions, and does not overwrite local skills. It enforces a hard limit of 100 new skills per UTC day across repeated runs. The scheduled **Daily upstream skill sync** workflow opens a pull request for each batch; it never merges automatically. The full eligible queue rolls out as reviewed batches. Explicitly proprietary content, entries with unavailable or unrecognized separate terms, and catalog entries without skill content are recorded but not copied. Review each imported skill before merging because upstream instructions may require tools or integrations that are not configured in this deployment.
+
+The importer mirrors the core `SKILL.md` instructions and any root license file available in the upstream checkout; it does not mirror auxiliary scripts, references, or other assets. Skills that depend on those files or on tools not configured here may need adaptation before they are useful in production.
+
+To preview the next eligible batch locally, run `python3 scripts/import_upstream_skills.py --limit 100 --dry-run`.
+
 ## Security
 
 - Keep this repository private.

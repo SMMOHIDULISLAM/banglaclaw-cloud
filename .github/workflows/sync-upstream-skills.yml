@@ -1,0 +1,42 @@
+name: Daily upstream skill sync
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out BanglaClaw
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Import up to 100 eligible upstream skills today
+        id: import
+        run: python3 scripts/import_upstream_skills.py --limit 100
+
+      - name: Open or update a review pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: automation/upstream-skills-${{ steps.import.outputs.batch_id }}
+          commit-message: "Import up to 100 upstream skills"
+          title: "Review up to 100 new upstream skills"
+          body: |
+            This daily sync imports no more than 100 new skill definitions per UTC day from
+            [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates).
+
+            Please review the skill instructions and provenance/license catalog before merging.
+            This workflow never merges its own pull request. Skills with explicitly
+            proprietary terms, unrecognized/unavailable separate license terms, or missing
+            skill content are not copied. Re-running the importer does not reset the daily cap.
+          delete-branch: false

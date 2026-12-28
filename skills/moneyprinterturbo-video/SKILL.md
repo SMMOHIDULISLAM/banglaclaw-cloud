@@ -1,6 +1,7 @@
 ---
 name: moneyprinterturbo-video
 description: Bangla-first MoneyPrinterTurbo video workflow for creating a narrated MP4 from a topic or script, including reels, educational, marketing and social videos. Use when asked for ভিডিও তৈরি, রিল, shorts, or MoneyPrinterTurbo.
+version: 1.3.2
 triggers:
   - MoneyPrinterTurbo
   - make a video
@@ -10,12 +11,9 @@ triggers:
   - ভিডিও তৈরি
   - রিল তৈরি
   - বাংলা ভিডিও
-metadata:
-  upstream: https://github.com/harry0703/MoneyPrinterTurbo
-  upstream_version: "1.3.2"
-  upstream_commit: "5b2e32d0079b566149be7f739900f2526d9436e8"
-  license: MIT
 ---
+
+<!-- Upstream: https://github.com/harry0703/MoneyPrinterTurbo | version: 1.3.2 | commit: 5b2e32d0079b566149be7f739900f2526d9436e8 | license: MIT -->
 
 # MoneyPrinterTurbo for BanglaClaw
 
