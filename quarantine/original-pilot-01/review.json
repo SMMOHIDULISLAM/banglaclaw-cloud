@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "candidate_count": 15,
+  "verified_executable": 0,
+  "candidates": [
+    {
+      "name": "cash-count-denomination-reconcile",
+      "sha256": "273dd9cde49bb5c9611a68a322b8ef80cea404d691f4f0695e76e0bc19272e2c",
+      "body_sha256": "85ee5622d201ed669ade3159c31039420e1be870e713e4acc35df2f010d367a0",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    },
+    {
+      "name": "tender-security-exposure-register",
+      "sha256": "cdb95d38d182808a7bb099d39b39cb82eb9ff1b78222800e0140f1c3e48b29fe",
+      "body_sha256": "3495f179842cf35a2c3c4b2e85e9b3ea20dbef80b21bdee05e0db8613b8eec83",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    },
+    {
+      "name": "lc-serial-gap-audit",
+      "sha256": "ed4725385e9e8448859b9e104bf9f115a5b168b80190f3fd2adafff0e0b53014",
+      "body_sha256": "fc61e989229f72016b4b6e66344cb85edcf559e7a938109ed827d43c811878f9",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    },
+    {
+      "name": "branch-vault-limit-monitor",
+      "sha256": "74b048a55e6b5897b44e5ed43ba140412c4d23e6d357d5d1423efaeeda97c87a",
+      "body_sha256": "34943c0dcbf032655083bdd8559b70f1541d685da1ffd31b73e24c3b528cd59a",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    },
+    {
+      "name": "credit-review-calendar",
+      "sha256": "e76aed7a91b86cda41998f17421caae1d8e4c6ba7585fd38c48c390c297b7d50",
+      "body_sha256": "a1f61c3699ae5c405195b7c1b1a8b1970497839ebce7f94f917477ef7f6aee60",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    },
+    {
+      "name": "invoice-sequence-gap-review",
+      "sha256": "b802709123d975c8f9b569deb4c59456335589a2c576e8544f5cf194c4e41b62",
+      "body_sha256": "ad2db2033484d21528b65e42eb4b445e35702ea4e95b914eb6247e8dbfe89f51",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    },
+    {
+      "name": "accrual-reversal-check",
+      "sha256": "98857455a2d348b4f8b6eddf0df9a23ffbaeebef93c4c9fe31a159808f78e9b6",
+      "body_sha256": "d322449f1472c79d1f445c6b148d9b8ec0ea232a0d6148ca0a92ddfa3c7366a5",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    },
+    {
+      "name": "interbank-clearing-aging",
+      "sha256": "debc2d9fac0323dc7d33a971f021b486624defdc2e075a1852e5358997238f08",
+      "body_sha256": "f600b45fa64554b704c027731fcae3fbeb7de5d2a9b5f11239ef7073dd290d97",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    },
+    {
+      "name": "payroll-control-total-review",
+      "sha256": "7154ca8d47aa6c0abe46ce6d962794c5b2ad02063d0ff41574f9cdaaed38528b",
+      "body_sha256": "c2ba1cabc9e7dd64f5c8b42fa57f08bd18ab4107a2931150eb4bf77604c70013",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    },
+    {
+      "name": "financial-statement-crossfoot",
+      "sha256": "b1e1dc5234c7ec981caec6dde54da27960a31c6152f195eede781a5956344018",
+      "body_sha256": "4fb7b2f6afaa6e33bd9a4dd704c713d77e905219d282dd60d58212b86ad4453c",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    },
+    {
+      "name": "data-join-reconciliation",
+      "sha256": "f7ae5b167341bf830e49827e2df562d1fe776a637c3b185ecabc4fbcd1b71774",
+      "body_sha256": "0fd75fde56a25f307c1d4820259bb623616c4b6a5962c9184bbef2e0cf9d1bed",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    },
+    {
+      "name": "forecast-horizon-alignment",
+      "sha256": "8fc035c53a59479bb7448569192f32c0616e0f6e5c7ead02ef8a75cbf2eab816",
+      "body_sha256": "97a76e2ae10bc6323851ef2afa0445ed45b15468ee737d39634064f7972345c1",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    },
+    {
+      "name": "model-cost-per-task-benchmark",
+      "sha256": "0c4012ebd8783e5b7cd75d7718dcf6ef0957df91bf35f76f744a6d68d327fd7c",
+      "body_sha256": "384288fc672d0ce32ccb028f62bdb36856d678ab0c04a5db2cc834a1891c413a",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    },
+    {
+      "name": "agent-permission-matrix",
+      "sha256": "3eaa23462a6794028dcbb37c6ecdc003d9aa5b4fe2bf6b611ba250a7d8ee94af",
+      "body_sha256": "e9fe2aa9188dfbfe8b8329dacce419905263ce13141fb5a8123da206ab796c65",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    },
+    {
+      "name": "skill-regression-evidence-register",
+      "sha256": "d3a3372b0429b549fa673f060b389ed5ab980a9da35a0a7389cf7498b6eca1de",
+      "body_sha256": "238d198a8953c18b8be3e83a1ac6c37b3f79737af04d8eca6217e1caa5130112",
+      "status": "quarantined",
+      "origin": "operator-authored candidate",
+      "license_review": "pending owner confirmation",
+      "execution_test": "not run"
+    }
+  ]
+}

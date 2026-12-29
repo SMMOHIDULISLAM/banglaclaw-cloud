@@ -1,0 +1,137 @@
+[
+  {
+    "name": "cash-count-denomination-reconcile",
+    "description": "Reconcile physical cash denominations with a cashbook control balance.",
+    "bangla_trigger": "নগদ গণনা মিল",
+    "required_inputs": "Denomination counts, currency, cashbook closing balance, as-of time.",
+    "method": "Multiply each denomination by count, reconcile sum to book total; separately flag mutilated or non-circulating notes and unresolved differences.",
+    "output": "Currency-level cash count worksheet and exception list.",
+    "checks": "Verify count integers, currency consistency and total; distinguish actual count from assumed amount."
+  },
+  {
+    "name": "tender-security-exposure-register",
+    "description": "Track contingent exposure across bid and performance security instruments.",
+    "bangla_trigger": "দরপত্র জামানত ঝুঁকি",
+    "required_inputs": "Instrument identifiers, tender references, amounts, currencies, type, status, release evidence and dates.",
+    "method": "Group by unique instrument and tender, distinguish cash security from guarantees, flag overlapping records without assuming cancellation or double liability.",
+    "output": "Exposure register and documented outstanding uncertainties.",
+    "checks": "Reconcile by currency and status; verify original evidence before asserting release."
+  },
+  {
+    "name": "lc-serial-gap-audit",
+    "description": "Detect gaps, duplicates and ordering anomalies in a supplied import LC serial sequence.",
+    "bangla_trigger": "এলসি সিরিয়াল যাচাই",
+    "required_inputs": "Serial column, expected sequence scope, branch/year keys and source row references.",
+    "method": "Normalize explicitly documented prefixes and leading zeros; group by branch/year; compare numeric suffixes; distinguish gaps, duplicates, malformed and out-of-order items.",
+    "output": "Exception table with source rows and missing ranges.",
+    "checks": "Check group boundaries and do not infer that cancelled records are missing."
+  },
+  {
+    "name": "branch-vault-limit-monitor",
+    "description": "Compare supplied opening and closing vault balances to approved internal limits.",
+    "bangla_trigger": "ভল্ট সীমা পর্যবেক্ষণ",
+    "required_inputs": "Dated balances by currency, approved limits and temporary exceptions.",
+    "method": "Match limits to currency, date and branch; calculate excess and unknown-limit cases; separate overnight from intraday if supplied.",
+    "output": "Dated limit comparison for review.",
+    "checks": "Verify units and effective dates; no assertion of regulatory compliance."
+  },
+  {
+    "name": "credit-review-calendar",
+    "description": "Build a review schedule for an existing credit portfolio.",
+    "bangla_trigger": "ঋণ নবায়ন ক্যালেন্ডার",
+    "required_inputs": "Facility ID, last review, next review date, responsible role, current status.",
+    "method": "Sort dates, group overdue/due soon by explicitly stated as-of date, flag missing owners or dates; never imply approval.",
+    "output": "Prioritized review calendar with exception list.",
+    "checks": "Preserve original evidence and do not alter account status."
+  },
+  {
+    "name": "invoice-sequence-gap-review",
+    "description": "Identify unexplained invoice number gaps within an invoice series.",
+    "bangla_trigger": "চালান সিরিয়াল ফাঁক",
+    "required_inputs": "Invoice ID, numbering series, issue date, void records and source system.",
+    "method": "Separate each series; detect duplicates and gaps; match voided or cancelled entries; flag evidence gaps without alleging fraud.",
+    "output": "Dated exception report with invoice range references.",
+    "checks": "Check date/series boundaries and exclude documented voids from unresolved gaps."
+  },
+  {
+    "name": "accrual-reversal-check",
+    "description": "Match prior-period accruals to their posted or proposed reversals.",
+    "bangla_trigger": "অ্যাক্রুয়াল রিভার্সাল মিল",
+    "required_inputs": "Accrual journal IDs, accounts, prior period amounts, reversal dates and journal lines.",
+    "method": "Match by reference and account; flag missing, duplicated, partial or late reversals; distinguish actual evidence from proposed journals.",
+    "output": "Reversal status worksheet and adjustment draft if requested.",
+    "checks": "Reconcile debit and credit totals, periods and currencies."
+  },
+  {
+    "name": "interbank-clearing-aging",
+    "description": "Age unreconciled clearing items from approved bank ledger and settlement data.",
+    "bangla_trigger": "ক্লিয়ারিং বকেয়া বিশ্লেষণ",
+    "required_inputs": "Clearing IDs, value dates, debit/credit, settlement evidence, control balance and as-of date.",
+    "method": "Match clearing references and amounts; bucket unresolved items by age; separate timing from confirmed discrepancies.",
+    "output": "Clearing aging and evidence requests.",
+    "checks": "Reconcile open items to control balance; never post adjustments."
+  },
+  {
+    "name": "payroll-control-total-review",
+    "description": "Reconcile payroll register totals to a supplied authorized payment and general ledger control.",
+    "bangla_trigger": "বেতন নিয়ন্ত্রণ হিসাব",
+    "required_inputs": "Redacted payroll register totals, payment batch totals, deductions and ledger controls.",
+    "method": "Check gross less deductions equals net; compare payment batch and ledger totals; identify suspense or unallocated differences without exposing employee data.",
+    "output": "Aggregate payroll control reconciliation.",
+    "checks": "Verify period and currency; avoid retaining individual identifiers."
+  },
+  {
+    "name": "financial-statement-crossfoot",
+    "description": "Validate arithmetic and cross-statement links in provided financial statements.",
+    "bangla_trigger": "আর্থিক বিবরণী যোগফল যাচাই",
+    "required_inputs": "Statements, reporting period, currency units and comparative balances.",
+    "method": "Recalculate subtotals; check assets equal liabilities plus equity; compare cash movement, opening and closing cash where provided.",
+    "output": "Cross-foot and cross-reference exception table.",
+    "checks": "Check signs and reporting units; no audit opinion."
+  },
+  {
+    "name": "data-join-reconciliation",
+    "description": "Reconcile record counts and amounts before and after an ETL join.",
+    "bangla_trigger": "ডেটা জয়েন মিল",
+    "required_inputs": "Input tables or summaries, join keys, expected cardinality, count and amount controls.",
+    "method": "Identify unmatched keys, one-to-many expansion and null join keys; compare pre/post counts and monetary totals.",
+    "output": "Join diagnostic with discrepancy breakdown.",
+    "checks": "Distinguish intentional one-to-many from duplication; reproduce with synthetic samples."
+  },
+  {
+    "name": "forecast-horizon-alignment",
+    "description": "Check forecast and actual observations are aligned by origin, target and horizon.",
+    "bangla_trigger": "পূর্বাভাস সময় মিল",
+    "required_inputs": "Forecast origin, target date, horizon, actual observations and calendar conventions.",
+    "method": "Compute horizon from dates using supplied frequency; identify mismatches, duplicate predictions and absent observations.",
+    "output": "Alignment matrix ready for evaluation.",
+    "checks": "Verify no forecast issued after target; do not impute missing actuals."
+  },
+  {
+    "name": "model-cost-per-task-benchmark",
+    "description": "Compare agent model cost and task success from supplied evaluation logs.",
+    "bangla_trigger": "মডেল খরচ তুলনা",
+    "required_inputs": "Task IDs, model, outcome, token counts, quoted rates and retry counts.",
+    "method": "Aggregate total measured cost and success rate by model; attribute retries; normalize on identical task sets; state missing pricing.",
+    "output": "Cost per successful task, latency and caveats.",
+    "checks": "Use supplied dated prices only; no external calls or spending."
+  },
+  {
+    "name": "agent-permission-matrix",
+    "description": "Review the proposed permission mapping of agent tools by user role.",
+    "bangla_trigger": "এজেন্ট অনুমতি তালিকা",
+    "required_inputs": "Roles, tools, actions, sensitivity levels, approval requirements and environment.",
+    "method": "Construct role-action matrix; flag wildcard scopes, ambiguous role inheritance, missing approval and untrusted instructions.",
+    "output": "Least-privilege proposal for owner review.",
+    "checks": "Deny unspecified actions; never modify actual permissions."
+  },
+  {
+    "name": "skill-regression-evidence-register",
+    "description": "Organize candidate skill evaluation evidence by version and test case.",
+    "bangla_trigger": "স্কিল রিগ্রেশন প্রমাণ",
+    "required_inputs": "Skill IDs, versions, fixture IDs, actual/expected results, date and environment.",
+    "method": "Map every fixture to skill version and status; mark failures, skipped tests and stale evidence; distinguish automated tests from review.",
+    "output": "Evidence register and unresolved test coverage.",
+    "checks": "Verify version/hash match and no promotion based on missing results."
+  }
+]
