@@ -3,6 +3,15 @@ const prompt = document.querySelector("#prompt");
 const messages = document.querySelector("#messages");
 const status = document.querySelector("#status");
 const button = form.querySelector("button");
+const token = document.createElement("input");
+token.type = "password";
+token.autocomplete = "off";
+token.placeholder = "Workspace access token";
+token.setAttribute("aria-label", "Workspace access token");
+token.required = true;
+token.style.cssText = "flex:1 1 100%;min-width:0;padding:10px;border-radius:8px;border:1px solid #34516f;background:#0c1d31;color:white";
+form.style.flexWrap = "wrap";
+form.prepend(token);
 
 function addMessage(text, kind) {
   const item = document.createElement("article");
@@ -25,7 +34,7 @@ form.addEventListener("submit", async (event) => {
   try {
     const response = await fetch("/api/chat", {
       method: "POST",
-      headers: {"content-type": "application/json"},
+      headers: {"content-type": "application/json", authorization: "Bearer " + token.value},
       body: JSON.stringify({text})
     });
     const data = await response.json();
