@@ -52,6 +52,12 @@ The backend key remains inside the Netlify Function and is never returned to the
 
 Store each reviewed skill at `skills/<skill-name>/SKILL.md`. Skills provide instructions; actual capabilities also require corresponding backend tools or MCP servers.
 
+### Xero and QuickBooks
+
+The `xero-accounting` and `quickbooks-accounting` skills provide Bangla-first workflow guidance for small businesses through complex, multi-entity organizations. Product editions, features and tax rules vary by country and change over time; confirm the organization's region and exact edition before relying on an edition-specific feature.
+
+Live access is opt-in through an external OAuth-enabled MCP connector. The example Xero and QuickBooks servers in `backend/banglaclaw.yaml` are disabled and use reserved `.invalid` URLs; replace each URL with a trusted connector endpoint, enable only after review, and set its bearer token in the backend host's secret manager. Allowlist only the exact read/write tools required after reviewing the connector's tool schemas and OAuth scopes; broad provider wildcards are intentionally not enabled. The connector must manage provider OAuth, token refresh, organization scoping and audit logs. BanglaClaw's current MCP config does not implement Xero/Intuit OAuth or per-user authorization itself. Never enable an untrusted connector, share provider credentials in chat, or post/update a live record without approval of the exact change.
+
 ## Security
 
 - Keep this repository private.

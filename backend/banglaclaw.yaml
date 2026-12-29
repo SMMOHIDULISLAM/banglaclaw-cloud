@@ -16,3 +16,23 @@ tools:
     - remember
     - recall
     - forget
+    # Add only reviewed, exact tool names (e.g. xero__get_invoices) after
+    # confirming the connector and the minimum required provider scopes.
+
+mcp:
+  servers:
+    # Replace the .invalid URL with a trusted OAuth-enabled Xero MCP connector.
+    # Keep disabled until configured and reviewed; allowlist exact tools above.
+    xero:
+      transport: http
+      enabled: false
+      url: https://xero-mcp.invalid/mcp
+      headers:
+        Authorization: "Bearer ${XERO_MCP_BEARER_TOKEN}"
+    # QuickBooks Online and Desktop/Enterprise need edition-compatible connectors.
+    quickbooks:
+      transport: http
+      enabled: false
+      url: https://quickbooks-mcp.invalid/mcp
+      headers:
+        Authorization: "Bearer ${QUICKBOOKS_MCP_BEARER_TOKEN}"
