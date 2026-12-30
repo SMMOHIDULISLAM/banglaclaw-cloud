@@ -79,3 +79,14 @@ To preview the next eligible batch locally, run `python3 scripts/import_upstream
 ## Local-free workflow
 
 Source management can happen through GitHub. Netlify and the backend host build from this repository, so no permanent project folder is required on a personal computer.
+
+## Local universal skill runtime (staging)
+
+See [offline integration and release checklist](docs/local-universal-agent.md).
+The no-cost standard-library runtime supports 30 allowlisted skills (including
+five existing deterministic pilots). It is available through an offline CLI and
+MCP stdio. The staged container configuration includes the local MCP server;
+verify the installed gateway's config and tool naming before deploying.
+Xero and QuickBooks export analysis is supported without an account connection.
+Voice communication is draft/simulation only; optional local speech synthesis
+uses an installed eSpeak NG binary. No external API or telephone call is made.

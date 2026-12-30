@@ -258,12 +258,15 @@ def exclusion_reason(
         "cc-by-4.0": "CC-BY-4.0",
         "isc": "ISC",
     }.get(declared)
+    # Fail closed: explicit recognized terms and an available matching notice.
+    if expected is None:
+        return "unrecognized-skill-license"
+    if not notice_paths:
+        return "separate-license-terms-unavailable"
     for notice_path in notice_paths:
         notice = get_license(item["path"], notice_path)
         if notice is None:
-            if "complete terms" in declared:
-                return "separate-license-terms-unavailable"
-            continue
+            return "separate-license-terms-unavailable"
         kind = classify_license_text(notice.decode("utf-8", errors="replace"))
         if kind == "restricted":
             return "restricted-skill-license"
