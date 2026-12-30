@@ -1,0 +1,2151 @@
+{
+  "schema_version": 1,
+  "reviewed_import_commit": "4e14390260fcc13bb7c2b8287da9bf94b5277270",
+  "upstream_commit": "eddb3e287e83e2bf26e9675e9cc7d918b1475003",
+  "root_license": {
+    "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/LICENSE",
+    "blob": "b92d7062bc207a15cf2fee3d04280fec730c8440",
+    "observed": "MIT; not blanket rights clearance for aggregated contributions"
+  },
+  "summary": {
+    "source_json_retrieved": 100,
+    "metadata_indicates_extra_files": 53,
+    "notices_indicated_in_metadata": 19,
+    "notices_retrieved": 3,
+    "strict_gate_preliminary_matches": 1,
+    "deferred": 99,
+    "execution_verified": 0
+  },
+  "rows": [
+    {
+      "name": "upstream-ai-research-parallel-agents",
+      "path": "ai-research/parallel-agents",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/parallel-agents.json",
+      "blob": "4ca74299e4074679b56eed2b94428e2d940d5f95",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-perplexity",
+      "path": "ai-research/perplexity",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/perplexity.json",
+      "blob": "4b0b13a0268121a1899b2091d7f542d37e4e352a",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "README.md",
+        "SKILL.md"
+      ],
+      "commit": "1c194fd27b9cb37a5ef68b213578c586b1072ce3",
+      "subject": "Add component migrator agent and migrate initial components (#303)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-post-training-grpo-rl-training",
+      "path": "ai-research/post-training-grpo-rl-training",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/post-training-grpo-rl-training.json",
+      "blob": "9017decdfab271a18a6343f397ab73cb7a8fdda7",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "README.md",
+        "SKILL.md",
+        "examples/reward_functions_library.py",
+        "templates/basic_grpo_training.py"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-post-training-miles",
+      "path": "ai-research/post-training-miles",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/post-training-miles.json",
+      "blob": "5f73a0ca78f2ebae30401143bccb0c7dd52f0f13",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/api-reference.md",
+        "references/troubleshooting.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-post-training-openrlhf",
+      "path": "ai-research/post-training-openrlhf",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/post-training-openrlhf.json",
+      "blob": "e6912c76aff48bdb119458cbf23202bd983c2184",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/algorithm-comparison.md",
+        "references/custom-rewards.md",
+        "references/hybrid-engine.md",
+        "references/multi-node-training.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-post-training-simpo",
+      "path": "ai-research/post-training-simpo",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/post-training-simpo.json",
+      "blob": "8d59d8adda1712f6e7328853c0d8075dcb2e087e",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/datasets.md",
+        "references/hyperparameters.md",
+        "references/loss-functions.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-post-training-slime",
+      "path": "ai-research/post-training-slime",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/post-training-slime.json",
+      "blob": "3e265c315ac0e37b8e52967fe1d8060907677d0b",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/api-reference.md",
+        "references/troubleshooting.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-post-training-torchforge",
+      "path": "ai-research/post-training-torchforge",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/post-training-torchforge.json",
+      "blob": "706ef6ead9733d526e347c309500b4be0575df35",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/api-reference.md",
+        "references/troubleshooting.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-post-training-trl-fine-tuning",
+      "path": "ai-research/post-training-trl-fine-tuning",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/post-training-trl-fine-tuning.json",
+      "blob": "8047092407f08a5f5b5c584ee05febbb061eaa29",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/dpo-variants.md",
+        "references/online-rl.md",
+        "references/reward-modeling.md",
+        "references/sft-training.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-post-training-verl",
+      "path": "ai-research/post-training-verl",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/post-training-verl.json",
+      "blob": "7cdff0d27e6b6c2041c853c91a649e3b7dc7d436",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/api-reference.md",
+        "references/troubleshooting.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-prompt-caching",
+      "path": "ai-research/prompt-caching",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/prompt-caching.json",
+      "blob": "ba45670879139fc75e3ec0cf897e0181ec472c6f",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "13da94c06601e0ab89f3d9f5e584a10f13d0b945",
+      "subject": "fix(skills): move non-spec frontmatter keys under metadata (299 skills) (#1258)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-prompt-engineer",
+      "path": "ai-research/prompt-engineer",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/prompt-engineer.json",
+      "blob": "3e16823c67d2e8204aee7e56bdab04f880d73c1c",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "13da94c06601e0ab89f3d9f5e584a10f13d0b945",
+      "subject": "fix(skills): move non-spec frontmatter keys under metadata (299 skills) (#1258)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-prompt-engineering",
+      "path": "ai-research/prompt-engineering",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/prompt-engineering.json",
+      "blob": "3f36fe021d70a3017dddd30b1cadc2b1f9c47edb",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-prompt-engineering-dspy",
+      "path": "ai-research/prompt-engineering-dspy",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/prompt-engineering-dspy.json",
+      "blob": "ffbb0a5bc9056c20ae6274ca2475442268db9678",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/examples.md",
+        "references/modules.md",
+        "references/optimizers.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-prompt-engineering-guidance",
+      "path": "ai-research/prompt-engineering-guidance",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/prompt-engineering-guidance.json",
+      "blob": "47ba69174bcbd50ed0c5c2f07a66497de07207f3",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/backends.md",
+        "references/constraints.md",
+        "references/examples.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-prompt-engineering-instructor",
+      "path": "ai-research/prompt-engineering-instructor",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/prompt-engineering-instructor.json",
+      "blob": "8563ae3adf129642b3c51182bc77e56263b2a6fd",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/examples.md",
+        "references/providers.md",
+        "references/validation.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-prompt-engineering-outlines",
+      "path": "ai-research/prompt-engineering-outlines",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/prompt-engineering-outlines.json",
+      "blob": "6d93107920250f74bb88705fe14b09398078cac4",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/backends.md",
+        "references/examples.md",
+        "references/json_generation.md"
+      ],
+      "commit": "fdfbaf11c4c5fac39273824baa58c56b06155d28",
+      "subject": "Agent compatibility per skill (SkillEvaluator Harness Check) + fix $N amounts in 49 skills (#1615)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-prompt-engineering-patterns",
+      "path": "ai-research/prompt-engineering-patterns",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/prompt-engineering-patterns.json",
+      "blob": "5e8082ebd706a8d5e2db4684b463ab5605164bb8",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "assets/few-shot-examples.json",
+        "assets/prompt-template-library.md",
+        "references/chain-of-thought.md",
+        "references/few-shot-learning.md",
+        "references/prompt-optimization.md",
+        "references/prompt-templates.md",
+        "references/system-prompts.md",
+        "scripts/optimize-prompt.py"
+      ],
+      "commit": "13da94c06601e0ab89f3d9f5e584a10f13d0b945",
+      "subject": "fix(skills): move non-spec frontmatter keys under metadata (299 skills) (#1258)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-prompt-library",
+      "path": "ai-research/prompt-library",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/prompt-library.json",
+      "blob": "215ae237bd3edc50d43653c773c3195326cdbc60",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-prompt-master",
+      "path": "ai-research/prompt-master",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/prompt-master.json",
+      "blob": "a88c09ba8149b68ed826115114ec3f18a21c78cc",
+      "declared": "MIT",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "SKILL.md"
+      ],
+      "commit": "ef0ca8b1c43a795491e9e69ac7df855ca4518be3",
+      "subject": "Create source.json (#2240)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-ai-research-prompt-master",
+        "notice_path": "cli-tool/components/skills/ai-research/prompt-master/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-pydantic-ai",
+      "path": "ai-research/pydantic-ai",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/pydantic-ai.json",
+      "blob": "93c32305640e075686c6521920d7b4b0ee22a598",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "13da94c06601e0ab89f3d9f5e584a10f13d0b945",
+      "subject": "fix(skills): move non-spec frontmatter keys under metadata (299 skills) (#1258)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-qa-test-planner",
+      "path": "ai-research/qa-test-planner",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/qa-test-planner.json",
+      "blob": "97a76916b0056457a4e5850f1a18faafaa553031",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "README.md",
+        "SKILL.md",
+        "references/bug_report_templates.md",
+        "references/figma_validation.md",
+        "references/regression_testing.md",
+        "references/test_case_templates.md",
+        "scripts/create_bug_report.sh",
+        "scripts/generate_test_cases.sh"
+      ],
+      "commit": "1c194fd27b9cb37a5ef68b213578c586b1072ce3",
+      "subject": "Add component migrator agent and migrate initial components (#303)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-rag-chroma",
+      "path": "ai-research/rag-chroma",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/rag-chroma.json",
+      "blob": "f332b0943e3db173a99ef083b69cc06fd66190c2",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/integration.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-rag-engineer",
+      "path": "ai-research/rag-engineer",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/rag-engineer.json",
+      "blob": "d7e1ed02f46787128feada3b85c3b413c040aa7f",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "13da94c06601e0ab89f3d9f5e584a10f13d0b945",
+      "subject": "fix(skills): move non-spec frontmatter keys under metadata (299 skills) (#1258)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-rag-faiss",
+      "path": "ai-research/rag-faiss",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/rag-faiss.json",
+      "blob": "2e369cbad323f071da223a014fa2a023c25adcce",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/index_types.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-rag-implementation",
+      "path": "ai-research/rag-implementation",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/rag-implementation.json",
+      "blob": "1e4400517f4e31eab6568c562400a7d1471b4fa2",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "13da94c06601e0ab89f3d9f5e584a10f13d0b945",
+      "subject": "fix(skills): move non-spec frontmatter keys under metadata (299 skills) (#1258)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-rag-milvus",
+      "path": "ai-research/rag-milvus",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/rag-milvus.json",
+      "blob": "ff71962cf933795588e90df07fa1ca67fc0bc7d1",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1e0b2cd093c6ff2a2f069e0bd9fd6e3e7d2c5ff6",
+      "subject": "Add Milvus retrieval skill (#1315)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-rag-pinecone",
+      "path": "ai-research/rag-pinecone",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/rag-pinecone.json",
+      "blob": "6cc06613cc5643755f12d5fb3c8cf29b19457215",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/deployment.md"
+      ],
+      "commit": "fdfbaf11c4c5fac39273824baa58c56b06155d28",
+      "subject": "Agent compatibility per skill (SkillEvaluator Harness Check) + fix $N amounts in 49 skills (#1615)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-rag-qdrant",
+      "path": "ai-research/rag-qdrant",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/rag-qdrant.json",
+      "blob": "a036112d716edcd63ee23bf19329e611b0a48bef",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/advanced-usage.md",
+        "references/troubleshooting.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-rag-sentence-transformers",
+      "path": "ai-research/rag-sentence-transformers",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/rag-sentence-transformers.json",
+      "blob": "7c09b38f17eba38e03f634535570651091e4b4b7",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/models.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-research-engineer",
+      "path": "ai-research/research-engineer",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/research-engineer.json",
+      "blob": "e77154d461d1e823e538d1a1f17e1184d0022886",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-safety-alignment-constitutional-ai",
+      "path": "ai-research/safety-alignment-constitutional-ai",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/safety-alignment-constitutional-ai.json",
+      "blob": "e6464cfb9c87cdc96709eb44309a26fec6c7a0ae",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-safety-alignment-llamaguard",
+      "path": "ai-research/safety-alignment-llamaguard",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/safety-alignment-llamaguard.json",
+      "blob": "151f6cfa709209c9f863ede485c5fd4e5a8d55d7",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-safety-alignment-nemo-guardrails",
+      "path": "ai-research/safety-alignment-nemo-guardrails",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/safety-alignment-nemo-guardrails.json",
+      "blob": "98a7a4d3d2a2b513878293922942dc98f559d7e7",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-subagent-driven-development",
+      "path": "ai-research/subagent-driven-development",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/subagent-driven-development.json",
+      "blob": "b1559a5d565bfaba9bb02c6b6e2e8113769fe10b",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "code-quality-reviewer-prompt.md",
+        "implementer-prompt.md",
+        "spec-reviewer-prompt.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-tokenization-huggingface-tokenizers",
+      "path": "ai-research/tokenization-huggingface-tokenizers",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/tokenization-huggingface-tokenizers.json",
+      "blob": "d3f77dda59b9524becc5839d8ad7dc1527764d10",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/algorithms.md",
+        "references/integration.md",
+        "references/pipeline.md",
+        "references/training.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-tokenization-sentencepiece",
+      "path": "ai-research/tokenization-sentencepiece",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/tokenization-sentencepiece.json",
+      "blob": "17f831ea8a5d5bca7a5955bec27b49a12d71190d",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/algorithms.md",
+        "references/training.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-voice-agents",
+      "path": "ai-research/voice-agents",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/voice-agents.json",
+      "blob": "fc2951d6d579a71c001cdd46c31aa27c5bdd4477",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "13da94c06601e0ab89f3d9f5e584a10f13d0b945",
+      "subject": "fix(skills): move non-spec frontmatter keys under metadata (299 skills) (#1258)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-ai-research-voice-ai-development",
+      "path": "ai-research/voice-ai-development",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/ai-research/voice-ai-development.json",
+      "blob": "f6d5ef58d1e3231cf5159f26e2fc6aa6c93f4236",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "13da94c06601e0ab89f3d9f5e584a10f13d0b945",
+      "subject": "fix(skills): move non-spec frontmatter keys under metadata (299 skills) (#1258)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-aimlapi-aimlapi-async-jobs",
+      "path": "aimlapi/aimlapi-async-jobs",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/aimlapi/aimlapi-async-jobs.json",
+      "blob": "31a51d6094055c746f7a4756c0f873bafbb6e166",
+      "declared": "Apache-2.0",
+      "frontmatter_license": "Apache-2.0",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "agents/openai.yaml",
+        "scripts/job.py"
+      ],
+      "commit": "96eafc8725274ddf7601e0a37f78f965edeef8b1",
+      "subject": "Add external skills: aimlapi/aimlapi-* (#1724)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-aimlapi-aimlapi-async-jobs",
+        "notice_path": "cli-tool/components/skills/aimlapi/aimlapi-async-jobs/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-aimlapi-aimlapi-batch",
+      "path": "aimlapi/aimlapi-batch",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/aimlapi/aimlapi-batch.json",
+      "blob": "20ef9ee014411d5527eec819d08143f925d5adc9",
+      "declared": "Apache-2.0",
+      "frontmatter_license": "Apache-2.0",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/limits-and-errors.md",
+        "scripts/batch.py"
+      ],
+      "commit": "96eafc8725274ddf7601e0a37f78f965edeef8b1",
+      "subject": "Add external skills: aimlapi/aimlapi-* (#1724)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-aimlapi-aimlapi-batch",
+        "notice_path": "cli-tool/components/skills/aimlapi/aimlapi-batch/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-aimlapi-aimlapi-chat",
+      "path": "aimlapi/aimlapi-chat",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/aimlapi/aimlapi-chat.json",
+      "blob": "fb280dee8757f1ef4f730b7319a1e3758c807e50",
+      "declared": "Apache-2.0",
+      "frontmatter_license": "Apache-2.0",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/inputs.md",
+        "references/tools-and-json.md"
+      ],
+      "commit": "96eafc8725274ddf7601e0a37f78f965edeef8b1",
+      "subject": "Add external skills: aimlapi/aimlapi-* (#1724)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-aimlapi-aimlapi-chat",
+        "notice_path": "cli-tool/components/skills/aimlapi/aimlapi-chat/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-aimlapi-aimlapi-costs",
+      "path": "aimlapi/aimlapi-costs",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/aimlapi/aimlapi-costs.json",
+      "blob": "3181c24c5cef983515d588b06bbff5432ec79d88",
+      "declared": "Apache-2.0",
+      "frontmatter_license": "Apache-2.0",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/logs.md"
+      ],
+      "commit": "96eafc8725274ddf7601e0a37f78f965edeef8b1",
+      "subject": "Add external skills: aimlapi/aimlapi-* (#1724)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-aimlapi-aimlapi-costs",
+        "notice_path": "cli-tool/components/skills/aimlapi/aimlapi-costs/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-aimlapi-aimlapi-decisions",
+      "path": "aimlapi/aimlapi-decisions",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/aimlapi/aimlapi-decisions.json",
+      "blob": "8e329c560df7a2b783a839b2d4433eb4aab277a5",
+      "declared": "Apache-2.0",
+      "frontmatter_license": "Apache-2.0",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/answers.md",
+        "references/routers.md",
+        "references/shapes.md",
+        "scripts/decide.py"
+      ],
+      "commit": "96eafc8725274ddf7601e0a37f78f965edeef8b1",
+      "subject": "Add external skills: aimlapi/aimlapi-* (#1724)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-aimlapi-aimlapi-decisions",
+        "notice_path": "cli-tool/components/skills/aimlapi/aimlapi-decisions/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-aimlapi-aimlapi-errors",
+      "path": "aimlapi/aimlapi-errors",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/aimlapi/aimlapi-errors.json",
+      "blob": "ccf7e6b20923725b42b25f438f56906cbe322eb5",
+      "declared": "Apache-2.0",
+      "frontmatter_license": "Apache-2.0",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/error-shapes.md",
+        "references/retry.md"
+      ],
+      "commit": "96eafc8725274ddf7601e0a37f78f965edeef8b1",
+      "subject": "Add external skills: aimlapi/aimlapi-* (#1724)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-aimlapi-aimlapi-errors",
+        "notice_path": "cli-tool/components/skills/aimlapi/aimlapi-errors/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-aimlapi-aimlapi-images",
+      "path": "aimlapi/aimlapi-images",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/aimlapi/aimlapi-images.json",
+      "blob": "dce3db13ba99dfc5b36665c20f6d0c278097b46c",
+      "declared": "Apache-2.0",
+      "frontmatter_license": "Apache-2.0",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "agents/openai.yaml"
+      ],
+      "commit": "96eafc8725274ddf7601e0a37f78f965edeef8b1",
+      "subject": "Add external skills: aimlapi/aimlapi-* (#1724)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-aimlapi-aimlapi-images",
+        "notice_path": "cli-tool/components/skills/aimlapi/aimlapi-images/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-aimlapi-aimlapi-models",
+      "path": "aimlapi/aimlapi-models",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/aimlapi/aimlapi-models.json",
+      "blob": "3d6c5dcebb15a39d3e2f660841207fd95c1f8714",
+      "declared": "Apache-2.0",
+      "frontmatter_license": "Apache-2.0",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/catalogue.md",
+        "references/metrics.md",
+        "scripts/models.py"
+      ],
+      "commit": "96eafc8725274ddf7601e0a37f78f965edeef8b1",
+      "subject": "Add external skills: aimlapi/aimlapi-* (#1724)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-aimlapi-aimlapi-models",
+        "notice_path": "cli-tool/components/skills/aimlapi/aimlapi-models/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-aimlapi-aimlapi-protocols",
+      "path": "aimlapi/aimlapi-protocols",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/aimlapi/aimlapi-protocols.json",
+      "blob": "aa5c182b79cce40a385028abf181d6e096db34a3",
+      "declared": "Apache-2.0",
+      "frontmatter_license": "Apache-2.0",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "agents/openai.yaml"
+      ],
+      "commit": "96eafc8725274ddf7601e0a37f78f965edeef8b1",
+      "subject": "Add external skills: aimlapi/aimlapi-* (#1724)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-aimlapi-aimlapi-protocols",
+        "notice_path": "cli-tool/components/skills/aimlapi/aimlapi-protocols/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-aimlapi-aimlapi-sandbox",
+      "path": "aimlapi/aimlapi-sandbox",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/aimlapi/aimlapi-sandbox.json",
+      "blob": "e7d662ac29b1bd04dec27176fe6ebafa7cb2c3f8",
+      "declared": "Apache-2.0",
+      "frontmatter_license": "Apache-2.0",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/errors.md",
+        "scripts/try.py"
+      ],
+      "commit": "96eafc8725274ddf7601e0a37f78f965edeef8b1",
+      "subject": "Add external skills: aimlapi/aimlapi-* (#1724)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-aimlapi-aimlapi-sandbox",
+        "notice_path": "cli-tool/components/skills/aimlapi/aimlapi-sandbox/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-aimlapi-aimlapi-setup",
+      "path": "aimlapi/aimlapi-setup",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/aimlapi/aimlapi-setup.json",
+      "blob": "e5a0ea13d0370b4f73864a066e1de77d577d251d",
+      "declared": "Apache-2.0",
+      "frontmatter_license": "Apache-2.0",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/agent-files.md",
+        "references/troubleshooting.md"
+      ],
+      "commit": "96eafc8725274ddf7601e0a37f78f965edeef8b1",
+      "subject": "Add external skills: aimlapi/aimlapi-* (#1724)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-aimlapi-aimlapi-setup",
+        "notice_path": "cli-tool/components/skills/aimlapi/aimlapi-setup/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-aimlapi-aimlapi-speech",
+      "path": "aimlapi/aimlapi-speech",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/aimlapi/aimlapi-speech.json",
+      "blob": "aec83ef201a1ba6b6c63088e1491da7611d12dee",
+      "declared": "Apache-2.0",
+      "frontmatter_license": "Apache-2.0",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/stt.md",
+        "references/tts.md",
+        "scripts/speech.py"
+      ],
+      "commit": "96eafc8725274ddf7601e0a37f78f965edeef8b1",
+      "subject": "Add external skills: aimlapi/aimlapi-* (#1724)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-aimlapi-aimlapi-speech",
+        "notice_path": "cli-tool/components/skills/aimlapi/aimlapi-speech/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-aimlapi-aimlapi-webhooks",
+      "path": "aimlapi/aimlapi-webhooks",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/aimlapi/aimlapi-webhooks.json",
+      "blob": "cef2fe8661844585ae6f8b1c39c74b9cd36ebb3d",
+      "declared": "Apache-2.0",
+      "frontmatter_license": "Apache-2.0",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "README.md",
+        "SKILL.md",
+        "agents/openai.yaml",
+        "references/events.md",
+        "references/test-vector.md",
+        "scripts/verify-webhook.mjs",
+        "scripts/verify_webhook.py"
+      ],
+      "commit": "96eafc8725274ddf7601e0a37f78f965edeef8b1",
+      "subject": "Add external skills: aimlapi/aimlapi-* (#1724)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-aimlapi-aimlapi-webhooks",
+        "notice_path": "cli-tool/components/skills/aimlapi/aimlapi-webhooks/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-analytics-google-analytics",
+      "path": "analytics/google-analytics",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/analytics/google-analytics.json",
+      "blob": "5da074ff1b2a5ff39ad49d59c77172f7b5357867",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        ".env.example",
+        "EXAMPLES.md",
+        "REFERENCE.md",
+        "SKILL.md",
+        "requirements.txt",
+        "scripts/analyze.py",
+        "scripts/ga_client.py"
+      ],
+      "commit": "cf8d128d8c9100d1491c435a5413fba67edc1791",
+      "subject": "feat(skills): add Google Analytics analysis Skill (#277)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-analytics-gtm-setup",
+      "path": "analytics/gtm-setup",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/analytics/gtm-setup.json",
+      "blob": "5c94f51e481ff1f2a430ee3bf6172a885a816da2",
+      "declared": "MIT",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "SKILL.md"
+      ],
+      "commit": "e06edc5cd4ba070bf120563da0c0497ff49d65f6",
+      "subject": "Add skill: analytics/gtm-setup (external) (#2262)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-analytics-gtm-setup",
+        "notice_path": "cli-tool/components/skills/analytics/gtm-setup/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-ab-test-setup",
+      "path": "business-marketing/ab-test-setup",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/ab-test-setup.json",
+      "blob": "a7d45faeb8d5094e861910cf44732b222c8d832a",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-agile-product-owner",
+      "path": "business-marketing/agile-product-owner",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/agile-product-owner.json",
+      "blob": "240b5b0edf82a7c4bcaa03ba338cea67af437e28",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "scripts/user_story_generator.py"
+      ],
+      "commit": "af0b99278d2f8b705bdf700f19c3125c05de7ede",
+      "subject": "feat: Add 56 new skills from community repos and custom creations",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-ai-directory-submitter",
+      "path": "business-marketing/ai-directory-submitter",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/ai-directory-submitter.json",
+      "blob": "a3d3247bb62c3ee9515a04e056b40302399cece9",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "fdfbaf11c4c5fac39273824baa58c56b06155d28",
+      "subject": "Agent compatibility per skill (SkillEvaluator Harness Check) + fix $N amounts in 49 skills (#1615)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-ai-product",
+      "path": "business-marketing/ai-product",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/ai-product.json",
+      "blob": "0fb7715d6bc30480abfa5b2945b4c3e1a9f3f5c0",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "13da94c06601e0ab89f3d9f5e584a10f13d0b945",
+      "subject": "fix(skills): move non-spec frontmatter keys under metadata (299 skills) (#1258)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-ai-wrapper-product",
+      "path": "business-marketing/ai-wrapper-product",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/ai-wrapper-product.json",
+      "blob": "0f5180165ab2099c93bc5e9dca30734a3158b1b6",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "13da94c06601e0ab89f3d9f5e584a10f13d0b945",
+      "subject": "fix(skills): move non-spec frontmatter keys under metadata (299 skills) (#1258)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-analytics-tracking",
+      "path": "business-marketing/analytics-tracking",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/analytics-tracking.json",
+      "blob": "056ccb54c2a87bced1e2dab05317e5c3a1e42a69",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-app-builder",
+      "path": "business-marketing/app-builder",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/app-builder.json",
+      "blob": "1b5307d36b5845b2451dc32162a18a897f2a0f77",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "agent-coordination.md",
+        "feature-building.md",
+        "project-detection.md",
+        "scaffolding.md",
+        "tech-stack.md",
+        "templates/SKILL.md",
+        "templates/astro-static/TEMPLATE.md",
+        "templates/chrome-extension/TEMPLATE.md",
+        "templates/cli-tool/TEMPLATE.md",
+        "templates/electron-desktop/TEMPLATE.md",
+        "templates/express-api/TEMPLATE.md",
+        "templates/flutter-app/TEMPLATE.md",
+        "templates/monorepo-turborepo/TEMPLATE.md",
+        "templates/nextjs-fullstack/TEMPLATE.md",
+        "templates/nextjs-saas/TEMPLATE.md",
+        "templates/nextjs-static/TEMPLATE.md",
+        "templates/nuxt-app/TEMPLATE.md",
+        "templates/python-fastapi/TEMPLATE.md",
+        "templates/react-native-app/TEMPLATE.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-app-store-optimization",
+      "path": "business-marketing/app-store-optimization",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/app-store-optimization.json",
+      "blob": "c157d524938339470128a307d8f17739768b920a",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "HOW_TO_USE.md",
+        "README.md",
+        "SKILL.md",
+        "ab_test_planner.py",
+        "aso_scorer.py",
+        "competitor_analyzer.py",
+        "expected_output.json",
+        "keyword_analyzer.py",
+        "launch_checklist.py",
+        "localization_helper.py",
+        "metadata_optimizer.py",
+        "review_analyzer.py",
+        "sample_input.json"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-brand-guidelines-anthropic",
+      "path": "business-marketing/brand-guidelines-anthropic",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/brand-guidelines-anthropic.json",
+      "blob": "277d78fb196f26b6c5f8a80cec1ef82204e4a2a9",
+      "declared": "Complete terms in LICENSE.txt",
+      "frontmatter_license": "Complete terms in LICENSE.txt",
+      "notices": [
+        "LICENSE.txt"
+      ],
+      "upstream_files": [
+        "LICENSE.txt",
+        "SKILL.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-business-marketing-brand-guidelines-anthropic",
+        "notice_path": "cli-tool/components/skills/business-marketing/brand-guidelines-anthropic/LICENSE.txt",
+        "blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+        "retrieved": true,
+        "kind": "Apache-2.0"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-brand-guidelines-community",
+      "path": "business-marketing/brand-guidelines-community",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/brand-guidelines-community.json",
+      "blob": "8e3bc40a9e9975e5805031f5be9e0497b236ed8b",
+      "declared": "Complete terms in LICENSE.txt",
+      "frontmatter_license": "Complete terms in LICENSE.txt",
+      "notices": [
+        "LICENSE.txt"
+      ],
+      "upstream_files": [
+        "LICENSE.txt",
+        "SKILL.md"
+      ],
+      "commit": "542e62503b30c86ee2bc9b21c7ef8ab37426d537",
+      "subject": "skills: set name to the folder name in 100 skills (#1269)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-business-marketing-brand-guidelines-community",
+        "notice_path": "cli-tool/components/skills/business-marketing/brand-guidelines-community/LICENSE.txt",
+        "blob": "7a4a3ea2424c09fbe48d455aed1eaa94d9124835",
+        "retrieved": true,
+        "kind": "Apache-2.0"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-ceo-advisor",
+      "path": "business-marketing/ceo-advisor",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/ceo-advisor.json",
+      "blob": "55c6a62ea2e62ca7a2a5074345e708973713aa4a",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/board_governance_investor_relations.md",
+        "references/executive_decision_framework.md",
+        "references/leadership_organizational_culture.md",
+        "scripts/financial_scenario_analyzer.py",
+        "scripts/strategy_analyzer.py"
+      ],
+      "commit": "af0b99278d2f8b705bdf700f19c3125c05de7ede",
+      "subject": "feat: Add 56 new skills from community repos and custom creations",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-competitive-ads-extractor",
+      "path": "business-marketing/competitive-ads-extractor",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/competitive-ads-extractor.json",
+      "blob": "acb40a0ba36c75c1b3367daa5814fcadadba2175",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "377b983e317059f18da0a3e3583c8fe75c919f8e",
+      "subject": "feat: Add 16 new skills from community repositories",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-competitor-alternatives",
+      "path": "business-marketing/competitor-alternatives",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/competitor-alternatives.json",
+      "blob": "74c2d90a1dbf8f6939cf4ed12440e230cb10ac70",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-content-creator",
+      "path": "business-marketing/content-creator",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/content-creator.json",
+      "blob": "3ea8ef52f884d339d257046d1c8f95a26426fa70",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "assets/content_calendar_template.md",
+        "references/brand_guidelines.md",
+        "references/content_frameworks.md",
+        "references/social_media_optimization.md",
+        "scripts/brand_voice_analyzer.py",
+        "scripts/seo_optimizer.py"
+      ],
+      "commit": "af0b99278d2f8b705bdf700f19c3125c05de7ede",
+      "subject": "feat: Add 56 new skills from community repos and custom creations",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-content-research-writer",
+      "path": "business-marketing/content-research-writer",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/content-research-writer.json",
+      "blob": "3ac04cb4266f83e9e9268f41234a885bc1f2af1f",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "377b983e317059f18da0a3e3583c8fe75c919f8e",
+      "subject": "feat: Add 16 new skills from community repositories",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-copy-editing",
+      "path": "business-marketing/copy-editing",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/copy-editing.json",
+      "blob": "206053abce7e77ce7ff165d21c8d23532143b078",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-copywriting",
+      "path": "business-marketing/copywriting",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/copywriting.json",
+      "blob": "b0aeff5923df8025d2bda3c75b32f53f01175894",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-cto-advisor",
+      "path": "business-marketing/cto-advisor",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/cto-advisor.json",
+      "blob": "786615b6e1fad105396729d59032a325042df7b6",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/architecture_decision_records.md",
+        "references/engineering_metrics.md",
+        "references/technology_evaluation_framework.md",
+        "scripts/team_scaling_calculator.py",
+        "scripts/tech_debt_analyzer.py"
+      ],
+      "commit": "af0b99278d2f8b705bdf700f19c3125c05de7ede",
+      "subject": "feat: Add 56 new skills from community repos and custom creations",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-email-sequence",
+      "path": "business-marketing/email-sequence",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/email-sequence.json",
+      "blob": "572436d21fc49a12d8c33f9b61331ba7591a5a4b",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-email-systems",
+      "path": "business-marketing/email-systems",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/email-systems.json",
+      "blob": "b27bb5331815a9a1f06279bb81a5b5fd29e262b8",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "13da94c06601e0ab89f3d9f5e584a10f13d0b945",
+      "subject": "fix(skills): move non-spec frontmatter keys under metadata (299 skills) (#1258)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-form-cro",
+      "path": "business-marketing/form-cro",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/form-cro.json",
+      "blob": "634b926b9c85ea56509aa87d64a523993f9b8876",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-free-tool-strategy",
+      "path": "business-marketing/free-tool-strategy",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/free-tool-strategy.json",
+      "blob": "9bbb517c1b61de6565ccc4f49cc6c94903116f0a",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-launch-strategy",
+      "path": "business-marketing/launch-strategy",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/launch-strategy.json",
+      "blob": "6bdbdd78c5ce9bf072afdd7b10cd4b3677537ac3",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-lead-research-assistant",
+      "path": "business-marketing/lead-research-assistant",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/lead-research-assistant.json",
+      "blob": "06c4463034ad3ec99f6e9b8b7aa34fa273afe316",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "377b983e317059f18da0a3e3583c8fe75c919f8e",
+      "subject": "feat: Add 16 new skills from community repositories",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-marketing-demand-acquisition",
+      "path": "business-marketing/marketing-demand-acquisition",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/marketing-demand-acquisition.json",
+      "blob": "a99110ef50f9bcc9944656ba987763b9c0c14751",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "scripts/calculate_cac.py"
+      ],
+      "commit": "fdfbaf11c4c5fac39273824baa58c56b06155d28",
+      "subject": "Agent compatibility per skill (SkillEvaluator Harness Check) + fix $N amounts in 49 skills (#1615)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-marketing-ideas",
+      "path": "business-marketing/marketing-ideas",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/marketing-ideas.json",
+      "blob": "6e859f99fe0e42db1bcf1366246fd043422388cf",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-marketing-psychology",
+      "path": "business-marketing/marketing-psychology",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/marketing-psychology.json",
+      "blob": "e3e313d9a51f95444e3bb7746a29ed798c141c19",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "fdfbaf11c4c5fac39273824baa58c56b06155d28",
+      "subject": "Agent compatibility per skill (SkillEvaluator Harness Check) + fix $N amounts in 49 skills (#1615)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-marketing-strategy-pmm",
+      "path": "business-marketing/marketing-strategy-pmm",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/marketing-strategy-pmm.json",
+      "blob": "dc5a8f1db1100bbe94a8ee168aa33f8352830b83",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "fdfbaf11c4c5fac39273824baa58c56b06155d28",
+      "subject": "Agent compatibility per skill (SkillEvaluator Harness Check) + fix $N amounts in 49 skills (#1615)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-micro-saas-launcher",
+      "path": "business-marketing/micro-saas-launcher",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/micro-saas-launcher.json",
+      "blob": "19e373acaf659899747898d35e473a102bff1be5",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "fdfbaf11c4c5fac39273824baa58c56b06155d28",
+      "subject": "Agent compatibility per skill (SkillEvaluator Harness Check) + fix $N amounts in 49 skills (#1615)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-nimply",
+      "path": "business-marketing/nimply",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/nimply.json",
+      "blob": "c4fabf08c0c886113fd010b5f58f168b5033f5cc",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [],
+      "upstream_files": [
+        "LICENSE",
+        "SKILL.md",
+        "references/agents.md",
+        "references/automations.md",
+        "references/developer-platform.md",
+        "references/integrations.md",
+        "references/pricing-and-credits.md",
+        "references/product-map.md",
+        "references/solution-playbooks.md",
+        "references/staying-current.md"
+      ],
+      "commit": "9e6377941801ac958f3785cc7382a54014077321",
+      "subject": "Add nimply external skill (business-marketing) (#1738)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-business-marketing-nimply",
+        "notice_path": "cli-tool/components/skills/business-marketing/nimply/LICENSE",
+        "blob": "",
+        "retrieved": false,
+        "kind": "unavailable"
+      },
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-onboarding-cro",
+      "path": "business-marketing/onboarding-cro",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/onboarding-cro.json",
+      "blob": "0b8059094b103fe43e2b1ce5e4464c57427da296",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-page-cro",
+      "path": "business-marketing/page-cro",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/page-cro.json",
+      "blob": "7f3df0e13a2e993896710ca06ec303da9998220f",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "fdfbaf11c4c5fac39273824baa58c56b06155d28",
+      "subject": "Agent compatibility per skill (SkillEvaluator Harness Check) + fix $N amounts in 49 skills (#1615)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-paid-ads",
+      "path": "business-marketing/paid-ads",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/paid-ads.json",
+      "blob": "01ab25a8d965c4f381b8ad631a0ff1eee7f802b5",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "fdfbaf11c4c5fac39273824baa58c56b06155d28",
+      "subject": "Agent compatibility per skill (SkillEvaluator Harness Check) + fix $N amounts in 49 skills (#1615)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-paywall-upgrade-cro",
+      "path": "business-marketing/paywall-upgrade-cro",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/paywall-upgrade-cro.json",
+      "blob": "9398c518aab2e5f1c97ba770370bedf47356bd1e",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-popup-cro",
+      "path": "business-marketing/popup-cro",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/popup-cro.json",
+      "blob": "56133a162b75088e410ace2cd85479bd081bb10f",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "fdfbaf11c4c5fac39273824baa58c56b06155d28",
+      "subject": "Agent compatibility per skill (SkillEvaluator Harness Check) + fix $N amounts in 49 skills (#1615)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-pricing-strategy",
+      "path": "business-marketing/pricing-strategy",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/pricing-strategy.json",
+      "blob": "5c3bf1c95b8447fa0e59a70342226044f8ffea30",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "fdfbaf11c4c5fac39273824baa58c56b06155d28",
+      "subject": "Agent compatibility per skill (SkillEvaluator Harness Check) + fix $N amounts in 49 skills (#1615)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-product-decision-agent",
+      "path": "business-marketing/product-decision-agent",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/product-decision-agent.json",
+      "blob": "359816c57a1deeb60952b16e02c33a83fde29db0",
+      "declared": "MIT",
+      "frontmatter_license": "MIT",
+      "notices": [
+        "LICENSE"
+      ],
+      "upstream_files": [
+        "LICENSE",
+        "SKILL.md",
+        "references/methodology-basis.md",
+        "references/product-playbooks.md",
+        "references/reasoning-engine.md",
+        "references/response-examples.md",
+        "scripts/quality_gate.py",
+        "scripts/test_quality_gate.py"
+      ],
+      "commit": "565ec67bf5138252c1414828a3cdd0913e2ee318",
+      "subject": "feat: add Chinese product decision agent skill (#690)",
+      "status": "fetched",
+      "notice_review": {
+        "name": "upstream-business-marketing-product-decision-agent",
+        "notice_path": "cli-tool/components/skills/business-marketing/product-decision-agent/LICENSE",
+        "blob": "aafdf1f8e09859665f65255a5bb39206fcf55148",
+        "retrieved": true,
+        "kind": "MIT"
+      },
+      "disposition": "preliminary-match-review-required",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-product-manager-toolkit",
+      "path": "business-marketing/product-manager-toolkit",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/product-manager-toolkit.json",
+      "blob": "b9591b61398e916f91d53cbca4c3389005c2b208",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "references/prd_templates.md",
+        "scripts/customer_interview_analyzer.py",
+        "scripts/rice_prioritizer.py"
+      ],
+      "commit": "af0b99278d2f8b705bdf700f19c3125c05de7ede",
+      "subject": "feat: Add 56 new skills from community repos and custom creations",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-product-strategist",
+      "path": "business-marketing/product-strategist",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/product-strategist.json",
+      "blob": "f23c38d5ba567fd576d78dc21660025deecdd38f",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "scripts/okr_cascade_generator.py"
+      ],
+      "commit": "af0b99278d2f8b705bdf700f19c3125c05de7ede",
+      "subject": "feat: Add 56 new skills from community repos and custom creations",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-programmatic-seo",
+      "path": "business-marketing/programmatic-seo",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/programmatic-seo.json",
+      "blob": "c2e4a1ea6177a82ec868f6bf9296dd7054962321",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "fdfbaf11c4c5fac39273824baa58c56b06155d28",
+      "subject": "Agent compatibility per skill (SkillEvaluator Harness Check) + fix $N amounts in 49 skills (#1615)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-referral-program",
+      "path": "business-marketing/referral-program",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/referral-program.json",
+      "blob": "7b3e5943fad7bf98e88888e69721251082f709ae",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "fdfbaf11c4c5fac39273824baa58c56b06155d28",
+      "subject": "Agent compatibility per skill (SkillEvaluator Harness Check) + fix $N amounts in 49 skills (#1615)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-schema-markup",
+      "path": "business-marketing/schema-markup",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/schema-markup.json",
+      "blob": "df463971229b08c91c4de51e9bfa0a0922fef83f",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-seo-audit",
+      "path": "business-marketing/seo-audit",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/seo-audit.json",
+      "blob": "06eae6957e7d37103f169c0b6efb909e76a9c7dc",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-seo-fundamentals",
+      "path": "business-marketing/seo-fundamentals",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/seo-fundamentals.json",
+      "blob": "bf10c724d832b9da81712df3d373b574916add6e",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md",
+        "scripts/seo_checker.py"
+      ],
+      "commit": "1deb97c72161528f6b7d84bc5117ae4be2e42735",
+      "subject": "feat: Migrate 244 skills from antigravity-awesome-skills repository (#309)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-seo-optimizer",
+      "path": "business-marketing/seo-optimizer",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/seo-optimizer.json",
+      "blob": "081cb823808dada75f2887d07ab9bb640a6aea5e",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1c859b46334fc1368a30aa4ded127d122de6561c",
+      "subject": "fix(skills): replace display-title names with the directory name (31 skills) (#1263)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    },
+    {
+      "name": "upstream-business-marketing-seoagent",
+      "path": "business-marketing/seoagent",
+      "source": "https://github.com/davila7/claude-code-templates/blob/eddb3e287e83e2bf26e9675e9cc7d918b1475003/dashboard/public/component-content/skills/business-marketing/seoagent.json",
+      "blob": "4adb124619c08c145c1e36f4e3f424aeaa0541cb",
+      "declared": "",
+      "frontmatter_license": "",
+      "notices": [],
+      "upstream_files": [
+        "SKILL.md"
+      ],
+      "commit": "1c859b46334fc1368a30aa4ded127d122de6561c",
+      "subject": "fix(skills): replace display-title names with the directory name (31 skills) (#1263)",
+      "status": "fetched",
+      "notice_review": null,
+      "disposition": "deferred",
+      "execution_status": "not_verified"
+    }
+  ]
+}
