@@ -16,3 +16,14 @@ tools:
     - remember
     - recall
     - forget
+    - local__list_local_skills
+    - local__run_local_skill
+    - local__search_skills
+
+mcp:
+  servers:
+    local:
+      transport: stdio
+      enabled: true
+      command: python3
+      args: ["-m", "adapters.local_runtime", "--root", "/app/skills"]

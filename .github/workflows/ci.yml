@@ -1,0 +1,45 @@
+name: Local test suite
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: python -m unittest discover -s tests -v
+      - run: python -m adapters.local_runtime --list
+      - run: python -m registry.catalog --db /tmp/skill-registry.sqlite3 build
+      - run: node --check web/app.js
+      - run: node --test tests/test_chat.mjs
+      - run: git diff --check
+  container-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -f backend/Dockerfile -t banglaclaw-staging .
+      - name: Check gateway startup with no external network
+        run: |
+          docker run -d --name banglaclaw-smoke --network none \
+            -e OPENAI_API_KEY=offline-test-placeholder \
+            -e BANGLACLAW_BASE_URL=http://127.0.0.1:9/v1 \
+            -e BANGLACLAW_MODEL=offline-placeholder \
+            -e BANGLACLAW_SECRET_KEY=offline-only-test-secret-not-real-123456789 \
+            banglaclaw-staging
+          trap 'docker logs banglaclaw-smoke; docker rm -f banglaclaw-smoke' EXIT
+          for i in $(seq 1 30); do
+            if docker exec banglaclaw-smoke node -e "fetch('http://127.0.0.1:3000/v1/openapi.json').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"; then
+              exit 0
+            fi
+            sleep 2
+          done
+          exit 1

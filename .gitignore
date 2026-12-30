@@ -5,6 +5,9 @@ node_modules/
 .netlify/
 dist/
 *.log
-__pycache__/
-*.py[cod]
 .DS_Store
+
+__pycache__/
+*.pyc
+*.sqlite3
+*.wav
