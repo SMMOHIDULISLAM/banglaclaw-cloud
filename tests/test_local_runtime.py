@@ -56,7 +56,7 @@ class LocalTests(unittest.TestCase):
         self.assertEqual(r["estimated"],"0.168")
     def test_no_unknown_or_external_tools(self):
         with self.assertRaises(ValueError): run("send-money",{})
-        self.assertEqual(len(list_skills()),30)
+        self.assertEqual(len(list_skills()),40)
         req={"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"run_local_skill","arguments":{"name":"send-email-now","payload":{}}}}
         self.assertTrue(dispatch(req,None)["result"]["isError"])
     def test_stdio_actual_process(self):
