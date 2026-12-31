@@ -1,0 +1,1856 @@
+{
+  "source": "https://github.com/NousResearch/hermes-agent",
+  "revision": "959ff5ce4bce56eeec73f24ccf1b545c00cd0827",
+  "skills": [
+    {
+      "name": "apple-notes",
+      "path": "skills/apple/apple-notes/SKILL.md",
+      "category": "skills/apple",
+      "sha": "3fcf4c25c0c025643ea32efc1f1173b07242f610",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/apple/apple-notes/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/apple/apple-notes"
+    },
+    {
+      "name": "apple-reminders",
+      "path": "skills/apple/apple-reminders/SKILL.md",
+      "category": "skills/apple",
+      "sha": "45366448708ecd06e35ac6ed07de4324c30244c2",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/apple/apple-reminders/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/apple/apple-reminders"
+    },
+    {
+      "name": "findmy",
+      "path": "skills/apple/findmy/SKILL.md",
+      "category": "skills/apple",
+      "sha": "d553d04b5178feed13d08b6bcf5024b8ed361170",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/apple/findmy/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/apple/findmy"
+    },
+    {
+      "name": "imessage",
+      "path": "skills/apple/imessage/SKILL.md",
+      "category": "skills/apple",
+      "sha": "82df6a6ecf8a81e9ff265fe2d70cabb44b0ebc6c",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/apple/imessage/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/apple/imessage"
+    },
+    {
+      "name": "claude-code",
+      "path": "skills/autonomous-ai-agents/claude-code/SKILL.md",
+      "category": "skills/autonomous-ai-agents",
+      "sha": "565701870b3603071ada3e74acc737a7edbe9799",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/autonomous-ai-agents/claude-code/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/autonomous-ai-agents/claude-code"
+    },
+    {
+      "name": "codex",
+      "path": "skills/autonomous-ai-agents/codex/SKILL.md",
+      "category": "skills/autonomous-ai-agents",
+      "sha": "4cf94cf81d777ecf689901bb4a55d068b0c6a9b2",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/autonomous-ai-agents/codex/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/autonomous-ai-agents/codex"
+    },
+    {
+      "name": "computer-use",
+      "path": "skills/autonomous-ai-agents/computer-use/SKILL.md",
+      "category": "skills/autonomous-ai-agents",
+      "sha": "a17b6901f636d9dc5a51ac35f50b8c90f6ba6ba3",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/autonomous-ai-agents/computer-use/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/autonomous-ai-agents/computer-use"
+    },
+    {
+      "name": "hermes-agent",
+      "path": "skills/autonomous-ai-agents/hermes-agent/SKILL.md",
+      "category": "skills/autonomous-ai-agents",
+      "sha": "73a52da929b2da9193cbc4b5b4a12faf16945682",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/autonomous-ai-agents/hermes-agent/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/autonomous-ai-agents/hermes-agent"
+    },
+    {
+      "name": "architecture-diagram",
+      "path": "skills/creative/architecture-diagram/SKILL.md",
+      "category": "skills/creative",
+      "sha": "2c813c53c131e67a76806e8dc5a2934efafba4a4",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/creative/architecture-diagram/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/creative/architecture-diagram"
+    },
+    {
+      "name": "ascii-video",
+      "path": "skills/creative/ascii-video/SKILL.md",
+      "category": "skills/creative",
+      "sha": "8534dfbfc09db84e0523d97a1218600677d54fa1",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/creative/ascii-video/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/creative/ascii-video"
+    },
+    {
+      "name": "baoyu-infographic",
+      "path": "skills/creative/baoyu-infographic/SKILL.md",
+      "category": "skills/creative",
+      "sha": "bab7607aadf4080b73543be4cd17163f21e67f21",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/creative/baoyu-infographic/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/creative/baoyu-infographic"
+    },
+    {
+      "name": "claude-design",
+      "path": "skills/creative/claude-design/SKILL.md",
+      "category": "skills/creative",
+      "sha": "1e6382d9ea632998b9d90559977d9f4c18a7f41e",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/creative/claude-design/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/creative/claude-design"
+    },
+    {
+      "name": "humanizer",
+      "path": "skills/creative/humanizer/SKILL.md",
+      "category": "skills/creative",
+      "sha": "74510278b1606a7b59214f42c358f0c5822b286b",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/creative/humanizer/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/creative/humanizer"
+    },
+    {
+      "name": "manim-video",
+      "path": "skills/creative/manim-video/SKILL.md",
+      "category": "skills/creative",
+      "sha": "1e775451dbd7a67b8dd0f528d871bd93c0d9b6d2",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/creative/manim-video/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/creative/manim-video"
+    },
+    {
+      "name": "p5js",
+      "path": "skills/creative/p5js/SKILL.md",
+      "category": "skills/creative",
+      "sha": "12af590b2fd7ef67a9cd721691e526fb8dc01b2d",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/creative/p5js/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/creative/p5js"
+    },
+    {
+      "name": "popular-web-designs",
+      "path": "skills/creative/popular-web-designs/SKILL.md",
+      "category": "skills/creative",
+      "sha": "24a926b6c16afa46e85b83a0ed7b9d03b8e2b7df",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/creative/popular-web-designs/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/creative/popular-web-designs"
+    },
+    {
+      "name": "songwriting-and-ai-music",
+      "path": "skills/creative/songwriting-and-ai-music/SKILL.md",
+      "category": "skills/creative",
+      "sha": "148e3d3e3b46cbfc3ab7117ce154aa23febe308b",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/creative/songwriting-and-ai-music/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/creative/songwriting-and-ai-music"
+    },
+    {
+      "name": "sdlc-review",
+      "path": "skills/devops/sdlc-review/SKILL.md",
+      "category": "skills/devops",
+      "sha": "c9d3450361ce7c475fc509aa6672a75a2f5780b8",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/devops/sdlc-review/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/devops/sdlc-review"
+    },
+    {
+      "name": "email-inbox-triage",
+      "path": "skills/email/email-inbox-triage/SKILL.md",
+      "category": "skills/email",
+      "sha": "b6d92f8cadd112e12b33fc4cbcd344ad406e5ab3",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/email/email-inbox-triage/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/email/email-inbox-triage"
+    },
+    {
+      "name": "himalaya",
+      "path": "skills/email/himalaya/SKILL.md",
+      "category": "skills/email",
+      "sha": "2a1e04db91ace658e07cb6f56bda9d21cab60b82",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/email/himalaya/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/email/himalaya"
+    },
+    {
+      "name": "youtube-content",
+      "path": "skills/media/youtube-content/SKILL.md",
+      "category": "skills/media",
+      "sha": "a41817139ead95276ac091c2e26bfbbed251bf93",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/media/youtube-content/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/media/youtube-content"
+    },
+    {
+      "name": "obsidian",
+      "path": "skills/note-taking/obsidian/SKILL.md",
+      "category": "skills/note-taking",
+      "sha": "cc8f3cf737a78fc68e73e5770ef0158815cb4028",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/note-taking/obsidian/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/note-taking/obsidian"
+    },
+    {
+      "name": "document-to-action-items",
+      "path": "skills/productivity/document-to-action-items/SKILL.md",
+      "category": "skills/productivity",
+      "sha": "44bc0821bb74babc7ccf9c5d9982aa40cfdad9c2",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/productivity/document-to-action-items/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/productivity/document-to-action-items"
+    },
+    {
+      "name": "maps",
+      "path": "skills/productivity/maps/SKILL.md",
+      "category": "skills/productivity",
+      "sha": "635f211741ead52fe8919c619a439ea0adbb0fe3",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/productivity/maps/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/productivity/maps"
+    },
+    {
+      "name": "meeting-action-items",
+      "path": "skills/productivity/meeting-action-items/SKILL.md",
+      "category": "skills/productivity",
+      "sha": "25221fd18ae9e8ec17cdc8b8cb0e20cf4db67ef2",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/productivity/meeting-action-items/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/productivity/meeting-action-items"
+    },
+    {
+      "name": "microsoft-office",
+      "path": "skills/productivity/microsoft-office/SKILL.md",
+      "category": "skills/productivity",
+      "sha": "f9dc0f37c452ef67c0f25871c9ebc9a7b9bdf3b1",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/productivity/microsoft-office/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/productivity/microsoft-office"
+    },
+    {
+      "name": "pdf",
+      "path": "skills/productivity/pdf/SKILL.md",
+      "category": "skills/productivity",
+      "sha": "39d3ab47a91c17b68d944ee81443b07fa8fcc926",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/productivity/pdf/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/productivity/pdf"
+    },
+    {
+      "name": "product-price-monitor",
+      "path": "skills/productivity/product-price-monitor/SKILL.md",
+      "category": "skills/productivity",
+      "sha": "e689351dd868396afb020150c85c9e3b21277fd0",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/productivity/product-price-monitor/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/productivity/product-price-monitor"
+    },
+    {
+      "name": "teams-meeting-pipeline",
+      "path": "skills/productivity/teams-meeting-pipeline/SKILL.md",
+      "category": "skills/productivity",
+      "sha": "c354a34c70a510e3b2f98423a1fd8736f87a06fe",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/productivity/teams-meeting-pipeline/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/productivity/teams-meeting-pipeline"
+    },
+    {
+      "name": "weekly-review-planning",
+      "path": "skills/productivity/weekly-review-planning/SKILL.md",
+      "category": "skills/productivity",
+      "sha": "4183382260ff7ea29dcd90aac3dc544b32773890",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/productivity/weekly-review-planning/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/productivity/weekly-review-planning"
+    },
+    {
+      "name": "arxiv",
+      "path": "skills/research/arxiv/SKILL.md",
+      "category": "skills/research",
+      "sha": "e128e39b68659873b01cbe8f390174cc0deadda8",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/research/arxiv/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/research/arxiv"
+    },
+    {
+      "name": "competitor-news-monitor",
+      "path": "skills/research/competitor-news-monitor/SKILL.md",
+      "category": "skills/research",
+      "sha": "929a17b29babd8f0cfbe04c749a228a4cb437338",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/research/competitor-news-monitor/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/research/competitor-news-monitor"
+    },
+    {
+      "name": "grounded-citations",
+      "path": "skills/research/grounded-citations/SKILL.md",
+      "category": "skills/research",
+      "sha": "5997f97d970ded7423985bd4d1f101f33854cf11",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/research/grounded-citations/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/research/grounded-citations"
+    },
+    {
+      "name": "xurl",
+      "path": "skills/social-media/xurl/SKILL.md",
+      "category": "skills/social-media",
+      "sha": "a784e2a21a83ee436a4afe6112911c4c3a53a35e",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/social-media/xurl/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/social-media/xurl"
+    },
+    {
+      "name": "codebase-inspection",
+      "path": "skills/software-development/codebase-inspection/SKILL.md",
+      "category": "skills/software-development",
+      "sha": "198b7e9c72eca0cf747a6acaac964961de4def75",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/software-development/codebase-inspection/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/software-development/codebase-inspection"
+    },
+    {
+      "name": "dogfood",
+      "path": "skills/software-development/dogfood/SKILL.md",
+      "category": "skills/software-development",
+      "sha": "3a37e6834db047ae4250b712f39c07e2be34dcf4",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/software-development/dogfood/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/software-development/dogfood"
+    },
+    {
+      "name": "github",
+      "path": "skills/software-development/github/SKILL.md",
+      "category": "skills/software-development",
+      "sha": "8e843115e3693da9ecb992225e74716dddec9b15",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/software-development/github/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/software-development/github"
+    },
+    {
+      "name": "requesting-code-review",
+      "path": "skills/software-development/requesting-code-review/SKILL.md",
+      "category": "skills/software-development",
+      "sha": "e8723c0f2b884a357bdc5d947404eedf8c545da5",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/software-development/requesting-code-review/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/software-development/requesting-code-review"
+    },
+    {
+      "name": "simplify-code",
+      "path": "skills/software-development/simplify-code/SKILL.md",
+      "category": "skills/software-development",
+      "sha": "da660952d889d79821f4cac89d511b4aa4aab0a4",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/software-development/simplify-code/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/software-development/simplify-code"
+    },
+    {
+      "name": "spike",
+      "path": "skills/software-development/spike/SKILL.md",
+      "category": "skills/software-development",
+      "sha": "3604bd863caea0c895622dfb9c740b9645eda47d",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/software-development/spike/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/software-development/spike"
+    },
+    {
+      "name": "systematic-debugging",
+      "path": "skills/software-development/systematic-debugging/SKILL.md",
+      "category": "skills/software-development",
+      "sha": "275746e7bb9bf0ed4cc45a9284f3a6277894fd4e",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/software-development/systematic-debugging/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/software-development/systematic-debugging"
+    },
+    {
+      "name": "test-driven-development",
+      "path": "skills/software-development/test-driven-development/SKILL.md",
+      "category": "skills/software-development",
+      "sha": "0979f7222a0cabfd6c4bd52381b720310c3029f7",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/software-development/test-driven-development/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/software-development/test-driven-development"
+    },
+    {
+      "name": "blocked-page-recovery",
+      "path": "skills/web/blocked-page-recovery/SKILL.md",
+      "category": "skills/web",
+      "sha": "29253c4a0d88b3ad551acb62766d16a59ef0d9d8",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/skills/web/blocked-page-recovery/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/skills/web/blocked-page-recovery"
+    },
+    {
+      "name": "agent-merge-conflict-arbiter",
+      "path": "optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter/SKILL.md",
+      "category": "optional-skills/autonomous-ai-agents",
+      "sha": "c7b481c2dcf9867b7b35870696f0790be7acb05b",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/autonomous-ai-agents/agent-merge-conflict-arbiter"
+    },
+    {
+      "name": "antigravity-cli",
+      "path": "optional-skills/autonomous-ai-agents/antigravity-cli/SKILL.md",
+      "category": "optional-skills/autonomous-ai-agents",
+      "sha": "2286c8df0d771671ad513e771947bafbfc9663a8",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/autonomous-ai-agents/antigravity-cli/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/autonomous-ai-agents/antigravity-cli"
+    },
+    {
+      "name": "blackbox",
+      "path": "optional-skills/autonomous-ai-agents/blackbox/SKILL.md",
+      "category": "optional-skills/autonomous-ai-agents",
+      "sha": "993ba7392140fbcf14f2fb3bbe4f1ef7f9a43951",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/autonomous-ai-agents/blackbox/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/autonomous-ai-agents/blackbox"
+    },
+    {
+      "name": "dynamic-workflow",
+      "path": "optional-skills/autonomous-ai-agents/dynamic-workflow/SKILL.md",
+      "category": "optional-skills/autonomous-ai-agents",
+      "sha": "fffb7b11b18125959c1777cf16265c6b31deb373",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/autonomous-ai-agents/dynamic-workflow/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/autonomous-ai-agents/dynamic-workflow"
+    },
+    {
+      "name": "grok",
+      "path": "optional-skills/autonomous-ai-agents/grok/SKILL.md",
+      "category": "optional-skills/autonomous-ai-agents",
+      "sha": "4f40504c2971abc6e5de29d7558ed8d782183c6a",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/autonomous-ai-agents/grok/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/autonomous-ai-agents/grok"
+    },
+    {
+      "name": "opencode",
+      "path": "optional-skills/autonomous-ai-agents/opencode/SKILL.md",
+      "category": "optional-skills/autonomous-ai-agents",
+      "sha": "b6ef8708156075f5db0f7529bb43b581b818f607",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/autonomous-ai-agents/opencode/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/autonomous-ai-agents/opencode"
+    },
+    {
+      "name": "openhands",
+      "path": "optional-skills/autonomous-ai-agents/openhands/SKILL.md",
+      "category": "optional-skills/autonomous-ai-agents",
+      "sha": "4955f29fc3160c688cf35186bf9d22515b3396c8",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/autonomous-ai-agents/openhands/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/autonomous-ai-agents/openhands"
+    },
+    {
+      "name": "evm",
+      "path": "optional-skills/blockchain/evm/SKILL.md",
+      "category": "optional-skills/blockchain",
+      "sha": "039f1d7da8a8c2e4314e85b0d62213d7ad4edb87",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/blockchain/evm/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/blockchain/evm"
+    },
+    {
+      "name": "hyperliquid",
+      "path": "optional-skills/blockchain/hyperliquid/SKILL.md",
+      "category": "optional-skills/blockchain",
+      "sha": "56dc737d135480de8cb79da2a7f7af9a098db50d",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/blockchain/hyperliquid/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/blockchain/hyperliquid"
+    },
+    {
+      "name": "solana",
+      "path": "optional-skills/blockchain/solana/SKILL.md",
+      "category": "optional-skills/blockchain",
+      "sha": "37536c80f865b97170ac1a35ece1353f5bc5cc0f",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/blockchain/solana/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/blockchain/solana"
+    },
+    {
+      "name": "one-three-one-rule",
+      "path": "optional-skills/communication/one-three-one-rule/SKILL.md",
+      "category": "optional-skills/communication",
+      "sha": "032b2140a7340051668794198dd65dbe1c35c6d6",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/communication/one-three-one-rule/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/communication/one-three-one-rule"
+    },
+    {
+      "name": "ai-presenter-video",
+      "path": "optional-skills/creative/ai-presenter-video/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "018fd69d0331842fe31ec5333d7a415bad4a3445",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/ai-presenter-video/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/ai-presenter-video"
+    },
+    {
+      "name": "anatomy",
+      "path": "optional-skills/creative/anatomy/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "00c84948f6b0b5807f52ac607c820584e6f68e09",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/anatomy/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/anatomy"
+    },
+    {
+      "name": "archify",
+      "path": "optional-skills/creative/archify/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "30c67129f468d4ae83631db2d8fc537e05fa740f",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/archify/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/archify"
+    },
+    {
+      "name": "ascii-art",
+      "path": "optional-skills/creative/ascii-art/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "888ef10bdb67205b91213498475ef1221374e630",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/ascii-art/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/ascii-art"
+    },
+    {
+      "name": "auteur",
+      "path": "optional-skills/creative/auteur/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "b7fd0ee826e25377a06853902d9749589cc1ab94",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/auteur/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/auteur"
+    },
+    {
+      "name": "baoyu-article-illustrator",
+      "path": "optional-skills/creative/baoyu-article-illustrator/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "2baafc3d38509451ed5324952dd48d32362d171a",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/baoyu-article-illustrator/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/baoyu-article-illustrator"
+    },
+    {
+      "name": "baoyu-comic",
+      "path": "optional-skills/creative/baoyu-comic/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "8ca881e981f16e4446b88277ec773e8d393ff799",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/baoyu-comic/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/baoyu-comic"
+    },
+    {
+      "name": "brag-slim",
+      "path": "optional-skills/creative/brag-slim/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "85b73582fbdfd80a6b0230a61bd85b3bda219547",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/brag-slim/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/brag-slim"
+    },
+    {
+      "name": "brag",
+      "path": "optional-skills/creative/brag/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "21665aa693cf47de7ee52960ae098eea5f231901",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/brag/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/brag"
+    },
+    {
+      "name": "comfyui",
+      "path": "optional-skills/creative/comfyui/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "5a59af036159033ce71451e11894c6744ece05ac",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/comfyui/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/comfyui"
+    },
+    {
+      "name": "concept-diagrams",
+      "path": "optional-skills/creative/concept-diagrams/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "d5bd15872d4fcb033b00debf8e9899a0fe59588c",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/concept-diagrams/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/concept-diagrams"
+    },
+    {
+      "name": "creative-ideation",
+      "path": "optional-skills/creative/creative-ideation/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "003f7f49781a6bb0a092315be1eb2ad19392e509",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/creative-ideation/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/creative-ideation"
+    },
+    {
+      "name": "design-md",
+      "path": "optional-skills/creative/design-md/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "e8f56a1f3e508d25f64988771e76aead1c08914d",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/design-md/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/design-md"
+    },
+    {
+      "name": "draw-your-font",
+      "path": "optional-skills/creative/draw-your-font/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "165c6f9912c09455debdcee76b971e03c95f21cc",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/draw-your-font/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/draw-your-font"
+    },
+    {
+      "name": "dream-loop",
+      "path": "optional-skills/creative/dream-loop/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "eccde77f10dbec4a69155ef90bf750e7874a77f8",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/dream-loop/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/dream-loop"
+    },
+    {
+      "name": "excalidraw",
+      "path": "optional-skills/creative/excalidraw/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "898aaa979e0b144a337d0f0c21787efbeab5cf1d",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/excalidraw/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/excalidraw"
+    },
+    {
+      "name": "heartmula",
+      "path": "optional-skills/creative/heartmula/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "0e62cd383d2c5399718897c719eccf700b9bc962",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/heartmula/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/heartmula"
+    },
+    {
+      "name": "hyperframes",
+      "path": "optional-skills/creative/hyperframes/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "b05c6cde91bbdeba03e31111bbdfcb21f22833fb",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/hyperframes/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/hyperframes"
+    },
+    {
+      "name": "impeccable",
+      "path": "optional-skills/creative/impeccable/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "f4c0e98d1715fe58a53b6c1d186b13cc2192f20a",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/impeccable/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/impeccable"
+    },
+    {
+      "name": "ip-as-logo",
+      "path": "optional-skills/creative/ip-as-logo/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "690fa41ddaf71641c513fee99a5f051a8f91e4b1",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/ip-as-logo/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/ip-as-logo"
+    },
+    {
+      "name": "kanban-video-orchestrator",
+      "path": "optional-skills/creative/kanban-video-orchestrator/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "d1ad9a3347db6334a794f137a04df2107ccba2e3",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/kanban-video-orchestrator/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/kanban-video-orchestrator"
+    },
+    {
+      "name": "meme-generation",
+      "path": "optional-skills/creative/meme-generation/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "f897c5ba29dd9b5a02f543d4dd2deebd55ed035d",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/meme-generation/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/meme-generation"
+    },
+    {
+      "name": "mono-color",
+      "path": "optional-skills/creative/mono-color/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "391caf9f53419d939b71d52bf0192e3b6eae04b5",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/mono-color/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/mono-color"
+    },
+    {
+      "name": "pixel-art",
+      "path": "optional-skills/creative/pixel-art/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "5305a69252b106515a261993ae46a38db52ba3df",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/pixel-art/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/pixel-art"
+    },
+    {
+      "name": "pretext",
+      "path": "optional-skills/creative/pretext/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "82df13a055411caaca98a8806f1858b2df8584c3",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/pretext/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/pretext"
+    },
+    {
+      "name": "simple-english",
+      "path": "optional-skills/creative/simple-english/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "251051f0bfa6b04a7a6a97652868fccf44b20415",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/simple-english/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/simple-english"
+    },
+    {
+      "name": "sketch",
+      "path": "optional-skills/creative/sketch/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "832fd7314de927d08a857f10e9861321cb73a89a",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/sketch/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/sketch"
+    },
+    {
+      "name": "social-media-content-calendar",
+      "path": "optional-skills/creative/social-media-content-calendar/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "694dff81c510528d28e51e49e6fb82a0d87ac40f",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/social-media-content-calendar/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/social-media-content-calendar"
+    },
+    {
+      "name": "system-atlas",
+      "path": "optional-skills/creative/system-atlas/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "98396b256f7e5cad06ea0e551718cb9229a3781a",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/system-atlas/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/system-atlas"
+    },
+    {
+      "name": "tldraw-offline",
+      "path": "optional-skills/creative/tldraw-offline/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "0f2af951aa5cd5e4bbe1b56c9224b01a2b7ed8ba",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/tldraw-offline/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/tldraw-offline"
+    },
+    {
+      "name": "unreal-mcp",
+      "path": "optional-skills/creative/unreal-mcp/SKILL.md",
+      "category": "optional-skills/creative",
+      "sha": "13ce0d7ecee15f27de050388116ea56fb3710227",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/creative/unreal-mcp/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/creative/unreal-mcp"
+    },
+    {
+      "name": "jupyter-notebook",
+      "path": "optional-skills/data-science/jupyter-notebook/SKILL.md",
+      "category": "optional-skills/data-science",
+      "sha": "fb437d59068605902747e3fa68dfd06732beea9a",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/data-science/jupyter-notebook/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/data-science/jupyter-notebook"
+    },
+    {
+      "name": "actual-setup",
+      "path": "optional-skills/devops/actual-setup/SKILL.md",
+      "category": "optional-skills/devops",
+      "sha": "42521ca71da25ded3b1d5945e273fbc9e87eb674",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/devops/actual-setup/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/devops/actual-setup"
+    },
+    {
+      "name": "docker-management",
+      "path": "optional-skills/devops/docker-management/SKILL.md",
+      "category": "optional-skills/devops",
+      "sha": "428eb43c45b0091099297f6c222ccf9fc85ebb3c",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/devops/docker-management/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/devops/docker-management"
+    },
+    {
+      "name": "hermes-s6-container-supervision",
+      "path": "optional-skills/devops/hermes-s6-container-supervision/SKILL.md",
+      "category": "optional-skills/devops",
+      "sha": "aaba1481b1805864ca403810d517937b87334487",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/devops/hermes-s6-container-supervision/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/devops/hermes-s6-container-supervision"
+    },
+    {
+      "name": "inference-sh-cli",
+      "path": "optional-skills/devops/inference-sh-cli/SKILL.md",
+      "category": "optional-skills/devops",
+      "sha": "b4fd25f6f8055c63426096d67177855a454a43fc",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/devops/inference-sh-cli/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/devops/inference-sh-cli"
+    },
+    {
+      "name": "pinggy-tunnel",
+      "path": "optional-skills/devops/pinggy-tunnel/SKILL.md",
+      "category": "optional-skills/devops",
+      "sha": "f475d6720187a2c416b89663d344d14b64bcfb8f",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/devops/pinggy-tunnel/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/devops/pinggy-tunnel"
+    },
+    {
+      "name": "setup-wizard-generator",
+      "path": "optional-skills/devops/setup-wizard-generator/SKILL.md",
+      "category": "optional-skills/devops",
+      "sha": "c5c339e25e37e1d495a8458788488140d17840c1",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/devops/setup-wizard-generator/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/devops/setup-wizard-generator"
+    },
+    {
+      "name": "watchers",
+      "path": "optional-skills/devops/watchers/SKILL.md",
+      "category": "optional-skills/devops",
+      "sha": "c33a77046acdc7a42eecd875da1849e0e2d0c340",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/devops/watchers/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/devops/watchers"
+    },
+    {
+      "name": "adversarial-ux-test",
+      "path": "optional-skills/dogfood/adversarial-ux-test/SKILL.md",
+      "category": "optional-skills/dogfood",
+      "sha": "2c5ba20c513b2049416f5d570303309c27bab423",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/dogfood/adversarial-ux-test/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/dogfood/adversarial-ux-test"
+    },
+    {
+      "name": "agentmail",
+      "path": "optional-skills/email/agentmail/SKILL.md",
+      "category": "optional-skills/email",
+      "sha": "c75297a1f56f86ed83a1de1f4e681804aa19f305",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/email/agentmail/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/email/agentmail"
+    },
+    {
+      "name": "3-statement-model",
+      "path": "optional-skills/finance/3-statement-model/SKILL.md",
+      "category": "optional-skills/finance",
+      "sha": "38c67dee384c41e82cd0706e10c48ed5f695fcda",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/finance/3-statement-model/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/finance/3-statement-model"
+    },
+    {
+      "name": "comps-analysis",
+      "path": "optional-skills/finance/comps-analysis/SKILL.md",
+      "category": "optional-skills/finance",
+      "sha": "e920ae2a269a722f47afc6ebb236620d1e8f0fb9",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/finance/comps-analysis/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/finance/comps-analysis"
+    },
+    {
+      "name": "dcf-model",
+      "path": "optional-skills/finance/dcf-model/SKILL.md",
+      "category": "optional-skills/finance",
+      "sha": "182b357ea0749695097a7772890d66ae151de0be",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/finance/dcf-model/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/finance/dcf-model"
+    },
+    {
+      "name": "excel-author",
+      "path": "optional-skills/finance/excel-author/SKILL.md",
+      "category": "optional-skills/finance",
+      "sha": "800431bc608ee174a1dcf5b67366871d16d4c21f",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/finance/excel-author/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/finance/excel-author"
+    },
+    {
+      "name": "lbo-model",
+      "path": "optional-skills/finance/lbo-model/SKILL.md",
+      "category": "optional-skills/finance",
+      "sha": "5f2be6ac65db3779fe017ebcba657716627c1eae",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/finance/lbo-model/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/finance/lbo-model"
+    },
+    {
+      "name": "merger-model",
+      "path": "optional-skills/finance/merger-model/SKILL.md",
+      "category": "optional-skills/finance",
+      "sha": "f80d9bf66a1a92a35066c1b53a9ce412e30b9810",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/finance/merger-model/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/finance/merger-model"
+    },
+    {
+      "name": "polymarket",
+      "path": "optional-skills/finance/polymarket/SKILL.md",
+      "category": "optional-skills/finance",
+      "sha": "aa25382639a2386ff05f83b70db1f76facd9fad7",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/finance/polymarket/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/finance/polymarket"
+    },
+    {
+      "name": "pptx-author",
+      "path": "optional-skills/finance/pptx-author/SKILL.md",
+      "category": "optional-skills/finance",
+      "sha": "3521aca15a99ba55f065b29c7fcad96627ea1a4a",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/finance/pptx-author/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/finance/pptx-author"
+    },
+    {
+      "name": "stocks",
+      "path": "optional-skills/finance/stocks/SKILL.md",
+      "category": "optional-skills/finance",
+      "sha": "37ecec00cc208e11517a7428ad292ac1bbed2645",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/finance/stocks/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/finance/stocks"
+    },
+    {
+      "name": "minecraft-modpack-server",
+      "path": "optional-skills/gaming/minecraft-modpack-server/SKILL.md",
+      "category": "optional-skills/gaming",
+      "sha": "4b2c5b5887bd0a78770c2a25af4da0831b6504a3",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/gaming/minecraft-modpack-server/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/gaming/minecraft-modpack-server"
+    },
+    {
+      "name": "pokemon-player",
+      "path": "optional-skills/gaming/pokemon-player/SKILL.md",
+      "category": "optional-skills/gaming",
+      "sha": "53ee465f118a2459882ea6b05e0b3af2acf11af1",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/gaming/pokemon-player/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/gaming/pokemon-player"
+    },
+    {
+      "name": "fitness-nutrition",
+      "path": "optional-skills/health/fitness-nutrition/SKILL.md",
+      "category": "optional-skills/health",
+      "sha": "f0024c45cd4c22e207dd268bbed02d01adf9d9a5",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/health/fitness-nutrition/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/health/fitness-nutrition"
+    },
+    {
+      "name": "neuroskill-bci",
+      "path": "optional-skills/health/neuroskill-bci/SKILL.md",
+      "category": "optional-skills/health",
+      "sha": "d16325abddab20aed90990a1b6249f1347add255",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/health/neuroskill-bci/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/health/neuroskill-bci"
+    },
+    {
+      "name": "fastmcp",
+      "path": "optional-skills/mcp/fastmcp/SKILL.md",
+      "category": "optional-skills/mcp",
+      "sha": "71d04dcd4e0539747e0d5be972a15657074e242a",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mcp/fastmcp/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mcp/fastmcp"
+    },
+    {
+      "name": "mcp-oauth-remote-gateway",
+      "path": "optional-skills/mcp/mcp-oauth-remote-gateway/SKILL.md",
+      "category": "optional-skills/mcp",
+      "sha": "5d5c384f6a0a7cccabe04c66638ee7a503133bb4",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mcp/mcp-oauth-remote-gateway/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mcp/mcp-oauth-remote-gateway"
+    },
+    {
+      "name": "mcporter",
+      "path": "optional-skills/mcp/mcporter/SKILL.md",
+      "category": "optional-skills/mcp",
+      "sha": "b5b1c3cc2a8207934ca4edbe912ad527696e4343",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mcp/mcporter/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mcp/mcporter"
+    },
+    {
+      "name": "gif-search",
+      "path": "optional-skills/media/gif-search/SKILL.md",
+      "category": "optional-skills/media",
+      "sha": "5416290a9d07cf766ef7889c5f92093263b7ad8b",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/media/gif-search/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/media/gif-search"
+    },
+    {
+      "name": "songsee",
+      "path": "optional-skills/media/songsee/SKILL.md",
+      "category": "optional-skills/media",
+      "sha": "a74c1ab271628cc4d9ecee42fbd7855c25315e31",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/media/songsee/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/media/songsee"
+    },
+    {
+      "name": "accelerate",
+      "path": "optional-skills/mlops/accelerate/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "128123fabd6d6df880a0f4aa9ac19f5927264f2f",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/accelerate/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/accelerate"
+    },
+    {
+      "name": "chroma",
+      "path": "optional-skills/mlops/chroma/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "57f1d82b9ca7607a9686f4e99d23edb11e656d61",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/chroma/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/chroma"
+    },
+    {
+      "name": "evaluating-llms-harness",
+      "path": "optional-skills/mlops/evaluation/evaluating-llms-harness/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "03452c9012e938d15a258679711f0f583973844e",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/evaluation/evaluating-llms-harness/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/evaluation/evaluating-llms-harness"
+    },
+    {
+      "name": "faiss",
+      "path": "optional-skills/mlops/faiss/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "19202c001be7e8fd4079a742a27a659d4d7aea17",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/faiss/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/faiss"
+    },
+    {
+      "name": "flash-attention",
+      "path": "optional-skills/mlops/flash-attention/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "fc49f70b94c1dd48a88d7628167b20a6954612ce",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/flash-attention/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/flash-attention"
+    },
+    {
+      "name": "llama-cpp",
+      "path": "optional-skills/mlops/inference/llama-cpp/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "07fe98a81f74ae69610f10dd5a3bd2cf8a75667f",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/inference/llama-cpp/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/inference/llama-cpp"
+    },
+    {
+      "name": "serving-llms-vllm",
+      "path": "optional-skills/mlops/inference/serving-llms-vllm/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "33441394013afc103547603c5fa604d2909c7bb2",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/inference/serving-llms-vllm/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/inference/serving-llms-vllm"
+    },
+    {
+      "name": "lambda-labs",
+      "path": "optional-skills/mlops/lambda-labs/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "9c345df19a312e5159cfcb6f3c269520ce24a53c",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/lambda-labs/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/lambda-labs"
+    },
+    {
+      "name": "modal",
+      "path": "optional-skills/mlops/modal/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "24e041a19c9e76c53d2b43ccb945b5b267099602",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/modal/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/modal"
+    },
+    {
+      "name": "segment-anything-model",
+      "path": "optional-skills/mlops/models/segment-anything-model/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "c1cd4272f56ec9e5e51446460ba03c62c4601acb",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/models/segment-anything-model/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/models/segment-anything-model"
+    },
+    {
+      "name": "nemo-curator",
+      "path": "optional-skills/mlops/nemo-curator/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "48cb211482f2bc6546a1eb608faf5df4484610d5",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/nemo-curator/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/nemo-curator"
+    },
+    {
+      "name": "obliteratus",
+      "path": "optional-skills/mlops/obliteratus/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "6464aab427d1a53d41a15d31ffeaa954edf58055",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/obliteratus/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/obliteratus"
+    },
+    {
+      "name": "peft",
+      "path": "optional-skills/mlops/peft/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "1a0a000f8c7355808ce2080944fe6c52cf0ca4ab",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/peft/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/peft"
+    },
+    {
+      "name": "pytorch-fsdp",
+      "path": "optional-skills/mlops/pytorch-fsdp/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "267caebf5099a5e0c4045142298b503f089b1178",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/pytorch-fsdp/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/pytorch-fsdp"
+    },
+    {
+      "name": "pytorch-lightning",
+      "path": "optional-skills/mlops/pytorch-lightning/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "3e03e55f936e918c4989edef532e00040fa28f69",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/pytorch-lightning/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/pytorch-lightning"
+    },
+    {
+      "name": "dspy",
+      "path": "optional-skills/mlops/research/dspy/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "674cb7e7df53eded7b9d68a8157a4dcb3bebb3ba",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/research/dspy/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/research/dspy"
+    },
+    {
+      "name": "saelens",
+      "path": "optional-skills/mlops/saelens/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "d2eb38a8a14fa14909b220e7edc2e89ffa392d11",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/saelens/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/saelens"
+    },
+    {
+      "name": "simpo",
+      "path": "optional-skills/mlops/simpo/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "4c080f86e9157261e1fafe554feb0170305b1d89",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/simpo/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/simpo"
+    },
+    {
+      "name": "slime",
+      "path": "optional-skills/mlops/slime/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "5589e930a7069b7654e4e1c0419f056503562fd1",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/slime/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/slime"
+    },
+    {
+      "name": "tensorrt-llm",
+      "path": "optional-skills/mlops/tensorrt-llm/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "5135aba5de9ea30f9e88284b5b3ec61b16c30e2c",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/tensorrt-llm/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/tensorrt-llm"
+    },
+    {
+      "name": "torchtitan",
+      "path": "optional-skills/mlops/torchtitan/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "a9fac73707a7fcc55e0e353844266ef8da4dffa7",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/torchtitan/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/torchtitan"
+    },
+    {
+      "name": "axolotl",
+      "path": "optional-skills/mlops/training/axolotl/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "513dea4ab59d36b530d2dcac7a1e6d33f90cd9c0",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/training/axolotl/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/training/axolotl"
+    },
+    {
+      "name": "unsloth",
+      "path": "optional-skills/mlops/training/unsloth/SKILL.md",
+      "category": "optional-skills/mlops",
+      "sha": "1074fdb37cbab6c7f29ee7f62fe407239aecd5d8",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/mlops/training/unsloth/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/mlops/training/unsloth"
+    },
+    {
+      "name": "stripe-link-cli",
+      "path": "optional-skills/payments/stripe-link-cli/SKILL.md",
+      "category": "optional-skills/payments",
+      "sha": "f631ae197d1766c8d23bd40750317b35dc644c61",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/payments/stripe-link-cli/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/payments/stripe-link-cli"
+    },
+    {
+      "name": "stripe-projects",
+      "path": "optional-skills/payments/stripe-projects/SKILL.md",
+      "category": "optional-skills/payments",
+      "sha": "949f279f5fdd50e8a0a30f453e8f98d842d4adab",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/payments/stripe-projects/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/payments/stripe-projects"
+    },
+    {
+      "name": "box",
+      "path": "optional-skills/productivity/box/SKILL.md",
+      "category": "optional-skills/productivity",
+      "sha": "78b827a6976bfa3563a350bcd0bda07a0fa8a2a7",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/productivity/box/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/productivity/box"
+    },
+    {
+      "name": "canvas",
+      "path": "optional-skills/productivity/canvas/SKILL.md",
+      "category": "optional-skills/productivity",
+      "sha": "5e5e3dabf7922ceb8683cae7304cddda1708674a",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/productivity/canvas/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/productivity/canvas"
+    },
+    {
+      "name": "decision-questionnaire",
+      "path": "optional-skills/productivity/decision-questionnaire/SKILL.md",
+      "category": "optional-skills/productivity",
+      "sha": "5545bcd32175c00192fb869f445335e61bef71ee",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/productivity/decision-questionnaire/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/productivity/decision-questionnaire"
+    },
+    {
+      "name": "google-workspace",
+      "path": "optional-skills/productivity/google-workspace/SKILL.md",
+      "category": "optional-skills/productivity",
+      "sha": "69ebc63864a214caf2bece38088a0fae894d21d4",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/productivity/google-workspace/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/productivity/google-workspace"
+    },
+    {
+      "name": "here-now",
+      "path": "optional-skills/productivity/here-now/SKILL.md",
+      "category": "optional-skills/productivity",
+      "sha": "18dbfa32db26d137ed9558a692e7d53b905b98ee",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/productivity/here-now/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/productivity/here-now"
+    },
+    {
+      "name": "live-dashboard",
+      "path": "optional-skills/productivity/live-dashboard/SKILL.md",
+      "category": "optional-skills/productivity",
+      "sha": "c189bb84baecc34e3ada307fdb808b7b4c75844e",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/productivity/live-dashboard/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/productivity/live-dashboard"
+    },
+    {
+      "name": "memento-flashcards",
+      "path": "optional-skills/productivity/memento-flashcards/SKILL.md",
+      "category": "optional-skills/productivity",
+      "sha": "3ea99e8de561cabaf015dd463736a6015b275773",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/productivity/memento-flashcards/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/productivity/memento-flashcards"
+    },
+    {
+      "name": "property-listings",
+      "path": "optional-skills/productivity/property-listings/SKILL.md",
+      "category": "optional-skills/productivity",
+      "sha": "42c45ec5b5160f3d56d08810a4e1234a3daffc84",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/productivity/property-listings/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/productivity/property-listings"
+    },
+    {
+      "name": "shop",
+      "path": "optional-skills/productivity/shop/SKILL.md",
+      "category": "optional-skills/productivity",
+      "sha": "71eedefdfd9177b1e2ecff4ccd0b5a0a4b2161b8",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/productivity/shop/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/productivity/shop"
+    },
+    {
+      "name": "siyuan",
+      "path": "optional-skills/productivity/siyuan/SKILL.md",
+      "category": "optional-skills/productivity",
+      "sha": "ba1a4d9a0e22a226071b04e44c2d90a89828de82",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/productivity/siyuan/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/productivity/siyuan"
+    },
+    {
+      "name": "telephony",
+      "path": "optional-skills/productivity/telephony/SKILL.md",
+      "category": "optional-skills/productivity",
+      "sha": "0e8a8d2fdf143ede884256d2cfda8dcdcec3cf63",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/productivity/telephony/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/productivity/telephony"
+    },
+    {
+      "name": "bioinformatics",
+      "path": "optional-skills/research/bioinformatics/SKILL.md",
+      "category": "optional-skills/research",
+      "sha": "a8a7c8bbf927e78d0502f47e3c300d2152c7e32d",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/research/bioinformatics/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/research/bioinformatics"
+    },
+    {
+      "name": "blogwatcher",
+      "path": "optional-skills/research/blogwatcher/SKILL.md",
+      "category": "optional-skills/research",
+      "sha": "edd2449b0111f2c376088eed6b49ab41e48d5fa0",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/research/blogwatcher/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/research/blogwatcher"
+    },
+    {
+      "name": "darwinian-evolver",
+      "path": "optional-skills/research/darwinian-evolver/SKILL.md",
+      "category": "optional-skills/research",
+      "sha": "d7140467a731eb6b48828fcd166f9898ad4ca3c0",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/research/darwinian-evolver/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/research/darwinian-evolver"
+    },
+    {
+      "name": "domain-intel",
+      "path": "optional-skills/research/domain-intel/SKILL.md",
+      "category": "optional-skills/research",
+      "sha": "1b38e71ffe3b3ee4b334e174eff6df72ce2fd08e",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/research/domain-intel/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/research/domain-intel"
+    },
+    {
+      "name": "drug-discovery",
+      "path": "optional-skills/research/drug-discovery/SKILL.md",
+      "category": "optional-skills/research",
+      "sha": "63a9c5376ce9b06f22b44ae4aa4eea3a17e511b1",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/research/drug-discovery/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/research/drug-discovery"
+    },
+    {
+      "name": "gitnexus-explorer",
+      "path": "optional-skills/research/gitnexus-explorer/SKILL.md",
+      "category": "optional-skills/research",
+      "sha": "023fb247a4f4ac1c45071680436f7aa3e63f85a7",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/research/gitnexus-explorer/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/research/gitnexus-explorer"
+    },
+    {
+      "name": "llm-wiki",
+      "path": "optional-skills/research/llm-wiki/SKILL.md",
+      "category": "optional-skills/research",
+      "sha": "e637ab7bc224418a16d70a0ae6919499adc2cb29",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/research/llm-wiki/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/research/llm-wiki"
+    },
+    {
+      "name": "osint-investigation",
+      "path": "optional-skills/research/osint-investigation/SKILL.md",
+      "category": "optional-skills/research",
+      "sha": "5b3dceb1e2bc9d6fc3dfa5e357d6a1026fcf2b24",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/research/osint-investigation/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/research/osint-investigation"
+    },
+    {
+      "name": "parallel-cli",
+      "path": "optional-skills/research/parallel-cli/SKILL.md",
+      "category": "optional-skills/research",
+      "sha": "1729bceb8b73c4469e18a7fdc3da557e76d4e3f4",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/research/parallel-cli/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/research/parallel-cli"
+    },
+    {
+      "name": "qmd",
+      "path": "optional-skills/research/qmd/SKILL.md",
+      "category": "optional-skills/research",
+      "sha": "1e4ed9a0afe71c51476d6a56fe05537cfbe0bacc",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/research/qmd/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/research/qmd"
+    },
+    {
+      "name": "research-paper-writing",
+      "path": "optional-skills/research/research-paper-writing/SKILL.md",
+      "category": "optional-skills/research",
+      "sha": "cb0a33dc6bd0779cf7da928cd3fb6d5918170379",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/research/research-paper-writing/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/research/research-paper-writing"
+    },
+    {
+      "name": "rss-feeds",
+      "path": "optional-skills/research/rss-feeds/SKILL.md",
+      "category": "optional-skills/research",
+      "sha": "8b3df165cb70c21fa6b0e29836530be0edfa9cfc",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/research/rss-feeds/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/research/rss-feeds"
+    },
+    {
+      "name": "scrapling",
+      "path": "optional-skills/research/scrapling/SKILL.md",
+      "category": "optional-skills/research",
+      "sha": "3d5578f46fc356db1b7686dfb166f1e47cc1ae15",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/research/scrapling/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/research/scrapling"
+    },
+    {
+      "name": "1password",
+      "path": "optional-skills/security/1password/SKILL.md",
+      "category": "optional-skills/security",
+      "sha": "86107eca49c7c61af00e7624bb67531c1ddd924a",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/security/1password/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/security/1password"
+    },
+    {
+      "name": "godmode",
+      "path": "optional-skills/security/godmode/SKILL.md",
+      "category": "optional-skills/security",
+      "sha": "080ab3c4165d386ed56ec7f2fe6b7aac18112ee5",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/security/godmode/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/security/godmode"
+    },
+    {
+      "name": "oss-forensics",
+      "path": "optional-skills/security/oss-forensics/SKILL.md",
+      "category": "optional-skills/security",
+      "sha": "69ff82db44b66a86bcbd1fb72872849d0d4fd0de",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/security/oss-forensics/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/security/oss-forensics"
+    },
+    {
+      "name": "sherlock",
+      "path": "optional-skills/security/sherlock/SKILL.md",
+      "category": "optional-skills/security",
+      "sha": "da473bfa7911f7dd2c972ddb315905104ce553e5",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/security/sherlock/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/security/sherlock"
+    },
+    {
+      "name": "unbroker",
+      "path": "optional-skills/security/unbroker/SKILL.md",
+      "category": "optional-skills/security",
+      "sha": "edc48ea2d0a6ea0e8b50dd3762d1c5f3c9dd847b",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/security/unbroker/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/security/unbroker"
+    },
+    {
+      "name": "web-pentest",
+      "path": "optional-skills/security/web-pentest/SKILL.md",
+      "category": "optional-skills/security",
+      "sha": "c835a4308614a91ce3aae07687dc324d3a239aee",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/security/web-pentest/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/security/web-pentest"
+    },
+    {
+      "name": "openhue",
+      "path": "optional-skills/smart-home/openhue/SKILL.md",
+      "category": "optional-skills/smart-home",
+      "sha": "f12bfce088ce5dbf27a4be438f57dd7714b59094",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/smart-home/openhue/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/smart-home/openhue"
+    },
+    {
+      "name": "reddit-reading",
+      "path": "optional-skills/social-media/reddit-reading/SKILL.md",
+      "category": "optional-skills/social-media",
+      "sha": "ea86e1c05771c7679c570892f0e065e3e143532e",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/social-media/reddit-reading/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/social-media/reddit-reading"
+    },
+    {
+      "name": "ast-grep",
+      "path": "optional-skills/software-development/ast-grep/SKILL.md",
+      "category": "optional-skills/software-development",
+      "sha": "33aa61142dd89216ec74a34ac3268dcf4baaf602",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/software-development/ast-grep/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/software-development/ast-grep"
+    },
+    {
+      "name": "code-wiki",
+      "path": "optional-skills/software-development/code-wiki/SKILL.md",
+      "category": "optional-skills/software-development",
+      "sha": "2464f502bbd03e0d369a70e59626138309f85d07",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/software-development/code-wiki/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/software-development/code-wiki"
+    },
+    {
+      "name": "grill-me",
+      "path": "optional-skills/software-development/grill-me/SKILL.md",
+      "category": "optional-skills/software-development",
+      "sha": "18d9d06ac992045a6ee10fd78a1840a2f5d08580",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/software-development/grill-me/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/software-development/grill-me"
+    },
+    {
+      "name": "hermes-agent-skill-authoring",
+      "path": "optional-skills/software-development/hermes-agent-skill-authoring/SKILL.md",
+      "category": "optional-skills/software-development",
+      "sha": "c66f399ad9476590ba925b76c78c60cfe5f8fdb7",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/software-development/hermes-agent-skill-authoring/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/software-development/hermes-agent-skill-authoring"
+    },
+    {
+      "name": "inspecting-hermes-desktop-dom",
+      "path": "optional-skills/software-development/inspecting-hermes-desktop-dom/SKILL.md",
+      "category": "optional-skills/software-development",
+      "sha": "5ef5b41fdd069b9833e3e398f3d6c05b17af6ad6",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/software-development/inspecting-hermes-desktop-dom/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/software-development/inspecting-hermes-desktop-dom"
+    },
+    {
+      "name": "node-inspect-debugger",
+      "path": "optional-skills/software-development/node-inspect-debugger/SKILL.md",
+      "category": "optional-skills/software-development",
+      "sha": "1d6a7215b20201ae5582aae1fb25cac94b9b7ba8",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/software-development/node-inspect-debugger/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/software-development/node-inspect-debugger"
+    },
+    {
+      "name": "pr-lens",
+      "path": "optional-skills/software-development/pr-lens/SKILL.md",
+      "category": "optional-skills/software-development",
+      "sha": "953d75a8e1dd8f0fb6097dc5777e2505251b09c0",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/software-development/pr-lens/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/software-development/pr-lens"
+    },
+    {
+      "name": "python-debugpy",
+      "path": "optional-skills/software-development/python-debugpy/SKILL.md",
+      "category": "optional-skills/software-development",
+      "sha": "55886f627b91cc559710376ccaf101b3a91ac1fd",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/software-development/python-debugpy/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/software-development/python-debugpy"
+    },
+    {
+      "name": "rest-graphql-debug",
+      "path": "optional-skills/software-development/rest-graphql-debug/SKILL.md",
+      "category": "optional-skills/software-development",
+      "sha": "ee46fedd1f9455316c39893ca34679a9cf6ce128",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/software-development/rest-graphql-debug/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/software-development/rest-graphql-debug"
+    },
+    {
+      "name": "subagent-driven-development",
+      "path": "optional-skills/software-development/subagent-driven-development/SKILL.md",
+      "category": "optional-skills/software-development",
+      "sha": "7d4419e4df285ee346a666eb920d2bde19a9c4f9",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/software-development/subagent-driven-development/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/software-development/subagent-driven-development"
+    },
+    {
+      "name": "cloudflare-temporary-deploy",
+      "path": "optional-skills/web-development/cloudflare-temporary-deploy/SKILL.md",
+      "category": "optional-skills/web-development",
+      "sha": "5ca4f7e5a09ed12439321901fc6cdebf3e430c40",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/web-development/cloudflare-temporary-deploy/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/web-development/cloudflare-temporary-deploy"
+    },
+    {
+      "name": "har-derived-api-client",
+      "path": "optional-skills/web-development/har-derived-api-client/SKILL.md",
+      "category": "optional-skills/web-development",
+      "sha": "05191f94f166749d0e787dd0dda557a715e4605e",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/web-development/har-derived-api-client/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/web-development/har-derived-api-client"
+    },
+    {
+      "name": "page-agent",
+      "path": "optional-skills/web-development/page-agent/SKILL.md",
+      "category": "optional-skills/web-development",
+      "sha": "a5e2e79c467145e4673311c5da953503162eeb4e",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/web-development/page-agent/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/web-development/page-agent"
+    },
+    {
+      "name": "publish-site",
+      "path": "optional-skills/web-development/publish-site/SKILL.md",
+      "category": "optional-skills/web-development",
+      "sha": "3c376f80ab36ce71cb8110f17d5d1f23cb3ec007",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/web-development/publish-site/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/web-development/publish-site"
+    },
+    {
+      "name": "scrollcraft",
+      "path": "optional-skills/web-development/scrollcraft/SKILL.md",
+      "category": "optional-skills/web-development",
+      "sha": "859f4a1a8515dfc3563541052e5b7704326201eb",
+      "source": "https://github.com/NousResearch/hermes-agent/blob/959ff5ce4bce56eeec73f24ccf1b545c00cd0827/optional-skills/web-development/scrollcraft/SKILL.md",
+      "status": "reference_only",
+      "license": "repository MIT; individual skill licenses and dependencies require review",
+      "id": "hermes/optional-skills/web-development/scrollcraft"
+    }
+  ]
+}
