@@ -8,10 +8,13 @@ RUN apt-get update && apt-get install -y --no-install-recommends python3 \
 WORKDIR /app
 COPY backend/banglaclaw.yaml ./banglaclaw.yaml
 COPY skills ./skills
+COPY scripts/gateway_triggers.py /tmp/gateway_triggers.py
+RUN python3 /tmp/gateway_triggers.py
 COPY third-party ./third-party
 COPY registry ./registry
 COPY adapters ./adapters
 COPY executors ./executors
+COPY studio ./studio
 
 ENV NODE_ENV=production
 ENV PORT=3000

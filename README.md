@@ -113,3 +113,10 @@ Six original offline review skills cover authorization record completeness,
 findings triage, control gaps, remediation tracking, human evidence review and
 management summaries. See [defensive security review](docs/defensive-security.md).
 No autonomous attack or scanner integration is included.
+
+### Create agents inside Bangla Claw
+
+Ask for a specialist or a multi-skill agent. The native `agent-create`,
+`agent-test` and `agent-run` skills share the same local runtime as
+[Agent Studio](docs/agent-studio.md). Run `python -m studio` to build, test,
+save and export a scoped browser app with Python 3.10+.

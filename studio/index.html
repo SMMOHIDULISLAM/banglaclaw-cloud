@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bangla Claw · Agent Studio</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar"><strong><span class="mark">/ / /</span> Bangla Claw</strong><span>Agent Studio</span><small>● Local</small></div></header>
+<main class="wrap">
+<section id="builder" hidden>
+<div class="bar"><h1>Build an agent</h1><button id="import">Import profile</button><input id="file" type="file" accept=".json" hidden></div>
+<div class="layout">
+<article>
+<div class="bar"><h2>Skill library</h2><small id="count"></small></div>
+<input id="search" type="search" placeholder="Search skills" aria-label="Search skills">
+<div id="filters"></div><div id="library"></div>
+</article>
+<aside>
+<h2>Agent setup</h2>
+<label>Agent name<input id="name" maxlength="80" placeholder="e.g. Finance assistant"></label>
+<p id="type"></p><div id="selected"></div>
+<button id="create" class="primary">Create agent →</button>
+<p>Choose one skill for a specialist or combine several in one app.</p>
+</aside>
+</div>
+</section>
+<section hidden id="runner">
+<div class="bar"><h1 id="title"></h1><button id="edit">Edit agent</button></div>
+<div class="layout"><article>
+<label id="chooser">Choose a skill<select id="picker"></select></label>
+<h2 id="skill"></h2><p id="mode"></p>
+<div id="fields"></div>
+<div class="bar"><button class="primary" id="run">Run skill →</button><button id="sample">Load example</button></div>
+<div id="result" aria-live="polite"></div>
+</article><aside>
+<h2>Agent tools</h2><button id="test">Test all skills</button><p id="checks"></p>
+<div id="share"><button id="save">Save profile</button><button id="export">Download agent app</button>
+<p>Profiles contain the name and selected skills only. Extract the app ZIP and start it with Python 3.10+.</p></div>
+</aside></div>
+</section>
+<div id="error" role="alert" hidden></div>
+</main></body></html>
