@@ -106,3 +106,10 @@ and Hermes Agent configuration. See [external skill catalogs](docs/external-skil
 for provenance, license terms, limits, examples and staging requirements. No
 external software installation, document upload, live cloud request or paid call
 is performed by these handlers.
+
+### Defensive security review (staging)
+
+Six original offline review skills cover authorization record completeness,
+findings triage, control gaps, remediation tracking, human evidence review and
+management summaries. See [defensive security review](docs/defensive-security.md).
+No autonomous attack or scanner integration is included.

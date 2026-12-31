@@ -1,9 +1,4 @@
-model:
-  provider: openai-compatible
-
-storage:
-  type: memory
-
+# Provider/model selected through deployment environment; use runtime storage defaults.
 skills:
   dirs:
     - /app/skills
