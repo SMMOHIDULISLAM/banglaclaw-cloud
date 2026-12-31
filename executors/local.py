@@ -5,6 +5,7 @@ import re
 from collections import defaultdict
 from datetime import date
 from decimal import Decimal, localcontext, InvalidOperation, ROUND_DOWN
+from adapters.external_catalog import NAMES as EXTERNAL_SKILLS, run as external_run
 from adapters.photocraft import NAMES as PHOTO_SKILLS, plan as photo_plan
 from executors.pilot import HANDLERS, run as run_pilot, number, field, currency, amount
 
@@ -154,7 +155,7 @@ def call_budget(p):
 
 LOCAL={"accounting-export-import":csv_import,"journal-validation":journal,"bank-reconciliation":bank_reconciliation,"receivable-payable-aging":aging,"straight-line-depreciation":depreciation,"call-summary":call_summary,"call-language-detection":language_detection,"call-budget":call_budget}
 def list_skills():
-    return [{"name":k,"mode":"local_calculation"} for k in sorted(set(LOCAL)|set(HANDLERS))]+[{"name":k,"mode":"draft_only","required":list(v[1])} for k,v in sorted(DRAFTS.items())]+[{"name":k,"mode":"plan_only","description":v} for k,v in sorted(PHOTO_SKILLS.items())]
+    return [{"name":k,"mode":"local_calculation"} for k in sorted(set(LOCAL)|set(HANDLERS))]+[{"name":k,"mode":"draft_only","required":list(v[1])} for k,v in sorted(DRAFTS.items())]+[{"name":k,"mode":"plan_only","description":v} for k,v in sorted(PHOTO_SKILLS.items())]+[{"name":k,"mode":"plan_or_reference","description":v} for k,v in sorted(EXTERNAL_SKILLS.items())]
 
 def run(name,payload):
     if not isinstance(name,str) or not isinstance(payload,dict): raise ValueError("invalid skill input")
@@ -165,6 +166,7 @@ def run(name,payload):
             if name in DRAFTS: return draft_plan(payload,*DRAFTS[name])
             if name in HANDLERS: return run_pilot(name,payload)
             if name in PHOTO_SKILLS: return photo_plan(name,payload)
+            if name in EXTERNAL_SKILLS: return external_run(name,payload)
             raise ValueError("unsupported skill")
     except (KeyError,TypeError,InvalidOperation,csv.Error) as exc:
         raise ValueError("invalid or missing skill input") from exc

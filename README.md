@@ -97,3 +97,12 @@ Ten PhotoCraft skills are available as local execution plans, with optional
 operator-run CLI editing and separate native MCP setup. See
 [PhotoCraft integration](docs/photocraft-integration.md). No binary or paid
 service is bundled, and the cloud runtime cannot execute the external editor.
+
+### Firecrawl, MinerU and Hermes catalogs (staging)
+
+The local MCP runtime includes catalog discovery and operator-reviewed plans for
+Firecrawl Local/Cloud, **MinerU** document parsing and OCR (by the MinerU Team),
+and Hermes Agent configuration. See [external skill catalogs](docs/external-skill-catalogs.md)
+for provenance, license terms, limits, examples and staging requirements. No
+external software installation, document upload, live cloud request or paid call
+is performed by these handlers.
