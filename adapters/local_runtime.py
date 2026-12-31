@@ -10,7 +10,7 @@ from executors.local import list_skills, run
 MAX_INPUT=256000
 TOOLS=[
     {"name":"list_local_skills","description":"List only executable offline skills and draft contracts.","inputSchema":{"type":"object","properties":{},"additionalProperties":False}},
-    {"name":"run_local_skill","description":"Run a local allowlisted calculation or prepare a draft. No external actions.","inputSchema":{"type":"object","properties":{"name":{"type":"string"},"payload":{"type":"object"}},"required":["name","payload"],"additionalProperties":False}},
+    {"name":"run_local_skill","description":"Create, test or run a scoped agent with agent-create, agent-test or agent-run. Also supports local calculations and drafts. No external actions.","inputSchema":{"type":"object","properties":{"name":{"type":"string"},"payload":{"type":"object"}},"required":["name","payload"],"additionalProperties":False}},
     {"name":"search_skills","description":"Search instruction metadata; entries are quarantined, not executable.","inputSchema":{"type":"object","properties":{"query":{"type":"string"},"limit":{"type":"integer","minimum":1,"maximum":30}},"required":["query"],"additionalProperties":False}},
 ]
 for tool in TOOLS:
