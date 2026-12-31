@@ -90,3 +90,10 @@ verify the installed gateway's config and tool naming before deploying.
 Xero and QuickBooks export analysis is supported without an account connection.
 Voice communication is draft/simulation only; optional local speech synthesis
 uses an installed eSpeak NG binary. No external API or telephone call is made.
+
+## PhotoCraft local image skills
+
+Ten PhotoCraft skills are available as local execution plans, with optional
+operator-run CLI editing and separate native MCP setup. See
+[PhotoCraft integration](docs/photocraft-integration.md). No binary or paid
+service is bundled, and the cloud runtime cannot execute the external editor.
