@@ -52,6 +52,14 @@ The backend key remains inside the Netlify Function and is never returned to the
 
 Store each reviewed skill at `skills/<skill-name>/SKILL.md`. Skills provide instructions; actual capabilities also require corresponding backend tools or MCP servers.
 
+### Curated AI-agent catalog
+
+The repository includes 1,000 curated AI-agent skills organized into 20 native packs, `skills/bc-pack-01-*/SKILL.md` through `skills/bc-pack-20-*/SKILL.md`, with 50 numbered skills in each pack. They cover reasoning, context engineering, orchestration, tool use, retrieval, data, coding, automation, multimodal work, model efficiency, evaluation, security, multi-agent systems, business operations, communication, professional domains, industry, robotics, collaboration, and governed frontier capabilities.
+
+`skills/ai-agent-skills-index.json` maps every pack to its runtime name, family, catalog range, and file path. Each pack contains its 50 original skill titles and tells the agent how to select and apply an individual capability, with family-specific procedures and safety boundaries. Replies follow the user's language, including Bangla when requested. These definitions do not simulate unavailable integrations: external actions still require the corresponding tools, credentials, validation, and approval controls.
+
+Run `python3 -m unittest discover -s tests -v` to check the complete catalog and the existing upstream importer.
+
 ### Upstream skills
 
 BanglaClaw can import the skill definitions published by [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates). Each imported skill is stored as a separate `skills/upstream-*/SKILL.md`; its category and source are recorded in `third-party/claude-code-templates-skills.json`.
