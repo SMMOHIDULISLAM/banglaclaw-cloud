@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "title": "1,000 AI Agent Skills for 2027 and Beyond",
+  "description": "Twenty native BanglaClaw skill packs containing fifty curated capabilities each.",
+  "total_skills": 1000,
+  "total_packs": 20,
+  "packs": [
+    {"pack_id": 1, "runtime_name": "bc-pack-01-agent-architecture", "family": "Agent architecture, reasoning, and problem solving", "catalog_range": [1, 50], "skill_count": 50, "path": "skills/bc-pack-01-agent-architecture/SKILL.md"},
+    {"pack_id": 2, "runtime_name": "bc-pack-02-prompting", "family": "Prompting, context engineering, and reusable skills", "catalog_range": [51, 100], "skill_count": 50, "path": "skills/bc-pack-02-prompting/SKILL.md"},
+    {"pack_id": 3, "runtime_name": "bc-pack-03-planning", "family": "Planning, workflow, and task orchestration", "catalog_range": [101, 150], "skill_count": 50, "path": "skills/bc-pack-03-planning/SKILL.md"},
+    {"pack_id": 4, "runtime_name": "bc-pack-04-tool-use", "family": "Tool use, APIs, and enterprise integration", "catalog_range": [151, 200], "skill_count": 50, "path": "skills/bc-pack-04-tool-use/SKILL.md"},
+    {"pack_id": 5, "runtime_name": "bc-pack-05-retrieval", "family": "Retrieval, knowledge, and memory", "catalog_range": [201, 250], "skill_count": 50, "path": "skills/bc-pack-05-retrieval/SKILL.md"},
+    {"pack_id": 6, "runtime_name": "bc-pack-06-data-engineering", "family": "Data engineering, analytics, and decision intelligence", "catalog_range": [251, 300], "skill_count": 50, "path": "skills/bc-pack-06-data-engineering/SKILL.md"},
+    {"pack_id": 7, "runtime_name": "bc-pack-07-coding", "family": "Coding, software delivery, and DevOps", "catalog_range": [301, 350], "skill_count": 50, "path": "skills/bc-pack-07-coding/SKILL.md"},
+    {"pack_id": 8, "runtime_name": "bc-pack-08-browser", "family": "Browser, computer, and document automation", "catalog_range": [351, 400], "skill_count": 50, "path": "skills/bc-pack-08-browser/SKILL.md"},
+    {"pack_id": 9, "runtime_name": "bc-pack-09-multimodal", "family": "Multimodal, voice, and generative interfaces", "catalog_range": [401, 450], "skill_count": 50, "path": "skills/bc-pack-09-multimodal/SKILL.md"},
+    {"pack_id": 10, "runtime_name": "bc-pack-10-model-adaptation", "family": "Model adaptation, inference, and efficiency", "catalog_range": [451, 500], "skill_count": 50, "path": "skills/bc-pack-10-model-adaptation/SKILL.md"},
+    {"pack_id": 11, "runtime_name": "bc-pack-11-evaluation", "family": "Evaluation, observability, and reliability", "catalog_range": [501, 550], "skill_count": 50, "path": "skills/bc-pack-11-evaluation/SKILL.md"},
+    {"pack_id": 12, "runtime_name": "bc-pack-12-security", "family": "Security, privacy, safety, and governance", "catalog_range": [551, 600], "skill_count": 50, "path": "skills/bc-pack-12-security/SKILL.md"},
+    {"pack_id": 13, "runtime_name": "bc-pack-13-multi-agent-systems-and-agent-interoperability", "family": "Multi-agent systems and agent interoperability", "catalog_range": [601, 650], "skill_count": 50, "path": "skills/bc-pack-13-multi-agent-systems-and-agent-interoperability/SKILL.md"},
+    {"pack_id": 14, "runtime_name": "bc-pack-14-business-operations-and-enterprise-functions", "family": "Business operations and enterprise functions", "catalog_range": [651, 700], "skill_count": 50, "path": "skills/bc-pack-14-business-operations-and-enterprise-functions/SKILL.md"},
+    {"pack_id": 15, "runtime_name": "bc-pack-15-sales", "family": "Sales, marketing, service, and communication", "catalog_range": [701, 750], "skill_count": 50, "path": "skills/bc-pack-15-sales/SKILL.md"},
+    {"pack_id": 16, "runtime_name": "bc-pack-16-science", "family": "Science, healthcare, legal, and finance", "catalog_range": [751, 800], "skill_count": 50, "path": "skills/bc-pack-16-science/SKILL.md"},
+    {"pack_id": 17, "runtime_name": "bc-pack-17-industry", "family": "Industry, commerce, and sustainability", "catalog_range": [801, 850], "skill_count": 50, "path": "skills/bc-pack-17-industry/SKILL.md"},
+    {"pack_id": 18, "runtime_name": "bc-pack-18-robotics", "family": "Robotics, IoT, edge, and spatial intelligence", "catalog_range": [851, 900], "skill_count": 50, "path": "skills/bc-pack-18-robotics/SKILL.md"},
+    {"pack_id": 19, "runtime_name": "bc-pack-19-human-agent-collaboration-and-personal-productivity", "family": "Human-agent collaboration and personal productivity", "catalog_range": [901, 950], "skill_count": 50, "path": "skills/bc-pack-19-human-agent-collaboration-and-personal-productivity/SKILL.md"},
+    {"pack_id": 20, "runtime_name": "bc-pack-20-self-improving-agents-and-frontier-capabilities", "family": "Self-improving agents and frontier capabilities", "catalog_range": [951, 1000], "skill_count": 50, "path": "skills/bc-pack-20-self-improving-agents-and-frontier-capabilities/SKILL.md"}
+  ]
+}
